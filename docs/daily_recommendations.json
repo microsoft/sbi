@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T02:18:56Z",
+  "generatedAt": "2026-11-29T02:17:34Z",
   "topN": 20,
   "scannedRepositories": [
     {
@@ -288,7 +288,7 @@
       "version": "8.0.34",
       "criticalVulnerabilities": 1,
       "highVulnerabilities": 38,
-      "totalVulnerabilities": 262,
+      "totalVulnerabilities": 266,
       "sizeBytes": 203423744,
       "sizeHuman": "194.0 MB",
       "createdDate": "2026-11-10T15:56:15.090569913Z",
@@ -305,7 +305,7 @@
       "version": "8.0.34",
       "criticalVulnerabilities": 1,
       "highVulnerabilities": 38,
-      "totalVulnerabilities": 262,
+      "totalVulnerabilities": 266,
       "sizeBytes": 228589568,
       "sizeHuman": "218.0 MB",
       "createdDate": "2026-11-10T15:56:19.940311013Z",
@@ -322,7 +322,7 @@
       "version": "8.0.428",
       "criticalVulnerabilities": 1,
       "highVulnerabilities": 141,
-      "totalVulnerabilities": 565,
+      "totalVulnerabilities": 571,
       "sizeBytes": 910163968,
       "sizeHuman": "868.0 MB",
       "createdDate": "2026-11-10T15:56:56.382848203Z",
