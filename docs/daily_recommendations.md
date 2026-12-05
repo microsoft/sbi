@@ -1,6 +1,6 @@
 # Daily Recommended Images by Language
 
-_Generated: 2026-12-04T02:18:46Z. Criteria: lowest critical → high → total vulnerabilities → size. Top 10 per language per base OS._
+_Generated: 2026-12-05T02:18:26Z. Criteria: lowest critical → high → total vulnerabilities → size. Top 10 per language per base OS._
 
 **Note:** Image sizes are based on Linux amd64 platform as reported by `docker images` on GitHub runners. Actual sizes may vary significantly on other platforms (macOS, Windows, etc.).
 
@@ -116,24 +116,24 @@ This report includes analysis from **46 configured sources** across 12 groups (s
 
 | Rank | Image | Version | Also Tagged As | Crit | High | Total | Size | Created | Digest | Pinned Reference |
 |------|-------|---------|----------------|------|------|-------|------|---------|--------|------------------|
-| 1 | `mcr.microsoft.com/dotnet/runtime:8.0` | 8.0.34 | - | 1 | 30 | 261 | 194.0 MB | 2026-11-10 | `sha256:21b0f8ba67be` | `mcr.microsoft.com/dotnet/runtime:8.0@sha256:21b0f8ba67bef2f121781d17a8e21956aeaa2d8da8e4b5db0da1ea8f91e2b6a1` |
-| 2 | `mcr.microsoft.com/dotnet/aspnet:8.0` | 8.0.34 | - | 1 | 30 | 261 | 218.0 MB | 2026-11-10 | `sha256:dccacae9e0e1` | `mcr.microsoft.com/dotnet/aspnet:8.0@sha256:dccacae9e0e103b5d3ba5fbe442dd8d3316b990cd8f2ec9be0a0ec9db0c0e520` |
-| 3 | `mcr.microsoft.com/dotnet/sdk:8.0` | 8.0.428 | - | 1 | 134 | 569 | 868.0 MB | 2026-11-10 | `sha256:1b955f179b02` | `mcr.microsoft.com/dotnet/sdk:8.0@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5` |
+| 1 | `mcr.microsoft.com/dotnet/runtime:8.0` | 8.0.34 | - | 1 | 22 | 261 | 194.0 MB | 2026-11-10 | `sha256:21b0f8ba67be` | `mcr.microsoft.com/dotnet/runtime:8.0@sha256:21b0f8ba67bef2f121781d17a8e21956aeaa2d8da8e4b5db0da1ea8f91e2b6a1` |
+| 2 | `mcr.microsoft.com/dotnet/aspnet:8.0` | 8.0.34 | - | 1 | 22 | 261 | 218.0 MB | 2026-11-10 | `sha256:dccacae9e0e1` | `mcr.microsoft.com/dotnet/aspnet:8.0@sha256:dccacae9e0e103b5d3ba5fbe442dd8d3316b990cd8f2ec9be0a0ec9db0c0e520` |
+| 3 | `mcr.microsoft.com/dotnet/sdk:8.0` | 8.0.428 | - | 1 | 126 | 569 | 868.0 MB | 2026-11-10 | `sha256:1b955f179b02` | `mcr.microsoft.com/dotnet/sdk:8.0@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5` |
 
 ### Ubuntu
 
 | Rank | Image | Version | Also Tagged As | Crit | High | Total | Size | Created | Digest | Pinned Reference |
 |------|-------|---------|----------------|------|------|-------|------|---------|--------|------------------|
-| 1 | `mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled` | 10.0.15 | - | 0 | 0 | 14 | 124.0 MB | 2026-12-02 | `sha256:9ff147edbb81` | `mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled@sha256:9ff147edbb811d8943cef69d05ede5b54f1420e90e3485e2a09150b7ebc0a832` |
-| 2 | `mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled-extra` | 10.0.15 | - | 0 | 0 | 14 | 162.0 MB | 2026-12-02 | `sha256:34effe1dcde0` | `mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled-extra@sha256:34effe1dcde0312696c4d45bcb8782f8b3f8dbc7b05510e4c80b3d7ba23252b6` |
-| 3 | `mcr.microsoft.com/dotnet/runtime:10.0-noble` | 10.0.15 | - | 0 | 0 | 38 | 209.0 MB | 2026-12-03 | `sha256:116e9caba2b2` | `mcr.microsoft.com/dotnet/runtime:10.0-noble@sha256:116e9caba2b281671b9157a5ca8d1171ec0868b5cd00272500ab13a6dc384a48` |
-| 4 | `mcr.microsoft.com/dotnet/aspnet:10.0-noble` | 10.0.15 | - | 0 | 0 | 38 | 237.0 MB | 2026-12-03 | `sha256:446dbac5f411` | `mcr.microsoft.com/dotnet/aspnet:10.0-noble@sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5` |
-| 5 | `mcr.microsoft.com/dotnet/sdk:10.0-noble` | 10.0.404 | - | 0 | 0 | 44 | 917.0 MB | 2026-12-03 | `sha256:cf3f65c82e25` | `mcr.microsoft.com/dotnet/sdk:10.0-noble@sha256:cf3f65c82e25016f002204a1940137934f5a368b4fa7084b6b744b08a4832eff` |
-| 6 | `mcr.microsoft.com/dotnet/runtime:8.0-noble` | 8.0.34 | - | 0 | 0 | 60 | 193.0 MB | 2026-11-10 | `sha256:7f2884767083` | `mcr.microsoft.com/dotnet/runtime:8.0-noble@sha256:7f28847670838ca16b8d8e228cfacd023fe74b279927d3cd01c640ce1b453283` |
-| 7 | `mcr.microsoft.com/dotnet/runtime:9.0-noble` | 9.0.23 | - | 0 | 0 | 60 | 198.0 MB | 2026-11-10 | `sha256:1830446e7cef` | `mcr.microsoft.com/dotnet/runtime:9.0-noble@sha256:1830446e7cef0e0b2eeb9251ac430908fdb91a23909c5cc754cb09b20416e883` |
-| 8 | `mcr.microsoft.com/dotnet/aspnet:8.0-noble` | 8.0.34 | - | 0 | 0 | 60 | 217.0 MB | 2026-11-10 | `sha256:fb50a3d0efad` | `mcr.microsoft.com/dotnet/aspnet:8.0-noble@sha256:fb50a3d0efad014b4fa8ee85fa498818172e38216cc73742821319f9db827bb2` |
-| 9 | `mcr.microsoft.com/dotnet/aspnet:9.0-noble` | 9.0.23 | - | 0 | 0 | 60 | 223.0 MB | 2026-11-10 | `sha256:d3c3622111a4` | `mcr.microsoft.com/dotnet/aspnet:9.0-noble@sha256:d3c3622111a4f6b380975634fb20dd18b5ecf9b230731017e5eb49ddd765db64` |
-| 10 | `mcr.microsoft.com/dotnet/sdk:9.0-noble` | 9.0.321 | - | 0 | 0 | 166 | 863.0 MB | 2026-11-10 | `sha256:eeaa543fc683` | `mcr.microsoft.com/dotnet/sdk:9.0-noble@sha256:eeaa543fc683baaae7389e83786f749add545f68cd2fecff19212f23a3bec58f` |
+| 1 | `mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled` | 10.0.15 | - | 0 | 0 | 32 | 124.0 MB | 2026-12-02 | `sha256:9ff147edbb81` | `mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled@sha256:9ff147edbb811d8943cef69d05ede5b54f1420e90e3485e2a09150b7ebc0a832` |
+| 2 | `mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled-extra` | 10.0.15 | - | 0 | 0 | 32 | 162.0 MB | 2026-12-02 | `sha256:34effe1dcde0` | `mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled-extra@sha256:34effe1dcde0312696c4d45bcb8782f8b3f8dbc7b05510e4c80b3d7ba23252b6` |
+| 3 | `mcr.microsoft.com/dotnet/runtime:10.0-noble` | 10.0.15 | - | 0 | 0 | 56 | 209.0 MB | 2026-12-03 | `sha256:116e9caba2b2` | `mcr.microsoft.com/dotnet/runtime:10.0-noble@sha256:116e9caba2b281671b9157a5ca8d1171ec0868b5cd00272500ab13a6dc384a48` |
+| 4 | `mcr.microsoft.com/dotnet/aspnet:10.0-noble` | 10.0.15 | - | 0 | 0 | 56 | 237.0 MB | 2026-12-03 | `sha256:446dbac5f411` | `mcr.microsoft.com/dotnet/aspnet:10.0-noble@sha256:446dbac5f41166b69462c29c109999b5bfc893993c4fe112cfe4a25e953272c5` |
+| 5 | `mcr.microsoft.com/dotnet/sdk:10.0-noble` | 10.0.404 | - | 0 | 0 | 68 | 917.0 MB | 2026-12-03 | `sha256:cf3f65c82e25` | `mcr.microsoft.com/dotnet/sdk:10.0-noble@sha256:cf3f65c82e25016f002204a1940137934f5a368b4fa7084b6b744b08a4832eff` |
+| 6 | `mcr.microsoft.com/dotnet/runtime:8.0-noble` | 8.0.34 | - | 0 | 0 | 78 | 193.0 MB | 2026-11-10 | `sha256:7f2884767083` | `mcr.microsoft.com/dotnet/runtime:8.0-noble@sha256:7f28847670838ca16b8d8e228cfacd023fe74b279927d3cd01c640ce1b453283` |
+| 7 | `mcr.microsoft.com/dotnet/runtime:9.0-noble` | 9.0.23 | - | 0 | 0 | 78 | 198.0 MB | 2026-11-10 | `sha256:1830446e7cef` | `mcr.microsoft.com/dotnet/runtime:9.0-noble@sha256:1830446e7cef0e0b2eeb9251ac430908fdb91a23909c5cc754cb09b20416e883` |
+| 8 | `mcr.microsoft.com/dotnet/aspnet:8.0-noble` | 8.0.34 | - | 0 | 0 | 78 | 217.0 MB | 2026-11-10 | `sha256:fb50a3d0efad` | `mcr.microsoft.com/dotnet/aspnet:8.0-noble@sha256:fb50a3d0efad014b4fa8ee85fa498818172e38216cc73742821319f9db827bb2` |
+| 9 | `mcr.microsoft.com/dotnet/aspnet:9.0-noble` | 9.0.23 | - | 0 | 0 | 78 | 223.0 MB | 2026-11-10 | `sha256:d3c3622111a4` | `mcr.microsoft.com/dotnet/aspnet:9.0-noble@sha256:d3c3622111a4f6b380975634fb20dd18b5ecf9b230731017e5eb49ddd765db64` |
+| 10 | `mcr.microsoft.com/dotnet/sdk:9.0-noble` | 9.0.321 | - | 0 | 0 | 190 | 863.0 MB | 2026-11-10 | `sha256:eeaa543fc683` | `mcr.microsoft.com/dotnet/sdk:9.0-noble@sha256:eeaa543fc683baaae7389e83786f749add545f68cd2fecff19212f23a3bec58f` |
 
 ## Go
 
@@ -148,20 +148,20 @@ This report includes analysis from **46 configured sources** across 12 groups (s
 
 | Rank | Image | Version | Also Tagged As | Crit | High | Total | Size | Created | Digest | Pinned Reference |
 |------|-------|---------|----------------|------|------|-------|------|---------|--------|------------------|
-| 1 | `mcr.microsoft.com/openjdk/jdk:21-azurelinux` | 21.0.13.1 | - | 0 | 0 | 0 | 489.0 MB | 2026-12-02 | `sha256:ed3f621679bc` | `mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:ed3f621679bcfa277c1abca837d1ae66afb60f4a3c328858ea89c5e29ba6c683` |
-| 2 | `mcr.microsoft.com/openjdk/jdk:25-azurelinux` | 25.0.5.1 | - | 0 | 0 | 0 | 533.0 MB | 2026-12-02 | `sha256:eab3bbe858e6` | `mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:eab3bbe858e60d30d0361c5db687b8200b7e4e013e8b8245fab23c4787ed06a6` |
-| 3 | `mcr.microsoft.com/openjdk/jdk:11-distroless` | 11.0.33.1 | - | 0 | 2 | 11 | 324.0 MB | 2026-12-02 | `sha256:0298cb319c4e` | `mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:0298cb319c4e81a1ccbcd3eb93b7c32b19c739a80ae3a8f5902f2b0a6e58cdbe` |
-| 4 | `mcr.microsoft.com/openjdk/jdk:17-distroless` | 17.0.21.1 | - | 0 | 2 | 11 | 327.0 MB | 2026-12-02 | `sha256:4d5e6db6ff87` | `mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:4d5e6db6ff8744988d558294d73f595ce56c6ed17604d32550021a7d92492106` |
-| 5 | `mcr.microsoft.com/openjdk/jdk:21-distroless` | 21.0.13.1 | - | 0 | 2 | 11 | 355.0 MB | 2026-12-02 | `sha256:e9524bbdef7d` | `mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:e9524bbdef7dc7d79a4e83681e3cb041e68cb47fac0654ab7a527d3829969b3d` |
-| 6 | `mcr.microsoft.com/openjdk/jdk:25-distroless` | 25.0.5.1 | - | 0 | 2 | 11 | 400.0 MB | 2026-12-02 | `sha256:f4622966468a` | `mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:f4622966468ace19d23845dce68ff1a10619c8789d242d70cb07f5cc477e4a56` |
+| 1 | `mcr.microsoft.com/openjdk/jdk:11-distroless` | 11.0.33.1 | - | 0 | 0 | 0 | 324.0 MB | 2026-12-05 | `sha256:dac29f4b1061` | `mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:dac29f4b1061454b6e70c45246169f140ca49b0817e3699be795fa5df81b9c87` |
+| 2 | `mcr.microsoft.com/openjdk/jdk:17-distroless` | 17.0.21.1 | - | 0 | 0 | 0 | 327.0 MB | 2026-12-05 | `sha256:2af62791cda3` | `mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:2af62791cda3e29c3cb0fbfa2203fc7fa5e1945c8afc2e7b3570b5195f2ff40e` |
+| 3 | `mcr.microsoft.com/openjdk/jdk:21-distroless` | 21.0.13.1 | - | 0 | 0 | 0 | 355.0 MB | 2026-12-05 | `sha256:96c7c71b6c2e` | `mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:96c7c71b6c2e3e73db6ef10c6ec91241ac45db9975bb2fa9b8efaf4efb62804d` |
+| 4 | `mcr.microsoft.com/openjdk/jdk:25-distroless` | 25.0.5.1 | - | 0 | 0 | 0 | 400.0 MB | 2026-12-05 | `sha256:089b6e7f8911` | `mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:089b6e7f891115f5b2641a5b63c7017605e05541f146cb8abc1e0ff7993b9e13` |
+| 5 | `mcr.microsoft.com/openjdk/jdk:21-azurelinux` | 21.0.13.1 | - | 0 | 0 | 0 | 480.0 MB | 2026-12-05 | `sha256:c89f27bb2a82` | `mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:c89f27bb2a82ebfebbbea5d01071189022556c94b456c6e3ad505caae4005214` |
+| 6 | `mcr.microsoft.com/openjdk/jdk:25-azurelinux` | 25.0.5.1 | - | 0 | 0 | 0 | 524.0 MB | 2026-12-05 | `sha256:5479075ee8b8` | `mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:5479075ee8b8422950c9a530f9b72e713077ec71be7b0fecea6fc60309185099` |
 
 ### Ubuntu
 
 | Rank | Image | Version | Also Tagged As | Crit | High | Total | Size | Created | Digest | Pinned Reference |
 |------|-------|---------|----------------|------|------|-------|------|---------|--------|------------------|
-| 1 | `mcr.microsoft.com/openjdk/jdk:17-ubuntu` | 17.0.21.1 | - | 0 | 0 | 129 | 432.0 MB | 2026-12-02 | `sha256:89ac827b749a` | `mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:89ac827b749ad1ee1e032cdab35b937e6c4450432d69213d803b4270ac240577` |
-| 2 | `mcr.microsoft.com/openjdk/jdk:21-ubuntu` | 21.0.13.1 | - | 0 | 0 | 129 | 460.0 MB | 2026-12-02 | `sha256:60c6f4515688` | `mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:60c6f451568868341d19842b410ff0d17f9bb2bb3cde39c4bb376117d8d23ebd` |
-| 3 | `mcr.microsoft.com/openjdk/jdk:25-ubuntu` | 25.0.5.1 | - | 0 | 0 | 129 | 504.0 MB | 2026-12-02 | `sha256:36f2ed8d82d8` | `mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:36f2ed8d82d8a0b1741fe332a9de0ffa4ebf744292fd1a7b4d3c26cb25e64d56` |
+| 1 | `mcr.microsoft.com/openjdk/jdk:17-ubuntu` | 17.0.21.1 | - | 0 | 0 | 114 | 445.0 MB | 2026-12-05 | `sha256:b8486b0c5a14` | `mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:b8486b0c5a1414bf05f8a93af30ca35dfe67e017b43c044ef7ed614c57f8fa66` |
+| 2 | `mcr.microsoft.com/openjdk/jdk:21-ubuntu` | 21.0.13.1 | - | 0 | 0 | 114 | 473.0 MB | 2026-12-05 | `sha256:b971cfea0e65` | `mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:b971cfea0e657bec51524f0b54fb9244edf07b37ff606ee76ea1aad4cc7ea687` |
+| 3 | `mcr.microsoft.com/openjdk/jdk:25-ubuntu` | 25.0.5.1 | - | 0 | 0 | 114 | 517.0 MB | 2026-12-05 | `sha256:a65ce6e1ace7` | `mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:a65ce6e1ace73857023f2e7a685f43d3342c342d16aff12fd19a9b99fbce482e` |
 
 ## Node
 
@@ -208,4 +208,4 @@ This report includes analysis from **46 configured sources** across 12 groups (s
 
 | Rank | Image | Version | Also Tagged As | Crit | High | Total | Size | Created | Digest | Pinned Reference |
 |------|-------|---------|----------------|------|------|-------|------|---------|--------|------------------|
-| 1 | `mcr.microsoft.com/dotnet/runtime-deps:10.0-noble-chiseled` | 24.04 | - | 0 | 0 | 14 | 14.1 MB | 2026-12-02 | `sha256:94c2820a626d` | `mcr.microsoft.com/dotnet/runtime-deps:10.0-noble-chiseled@sha256:94c2820a626d5a8876513635b853b2321eed41db1113aeb561b17abba8541ef6` |
+| 1 | `mcr.microsoft.com/dotnet/runtime-deps:10.0-noble-chiseled` | 24.04 | - | 0 | 0 | 32 | 14.1 MB | 2026-12-02 | `sha256:94c2820a626d` | `mcr.microsoft.com/dotnet/runtime-deps:10.0-noble-chiseled@sha256:94c2820a626d5a8876513635b853b2321eed41db1113aeb561b17abba8541ef6` |
