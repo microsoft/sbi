@@ -21,6 +21,7 @@
         "mcr.microsoft.com/azurelinux/distroless/base:3.0",
         "mcr.microsoft.com/azurelinux/distroless/minimal:3.0",
         "mcr.microsoft.com/azurelinux/busybox:1.36",
+        "mcr.microsoft.com/azurelinux/catalog/busybox:1.37-azl4",
         "mcr.microsoft.com/azurelinux/core:4",
         "mcr.microsoft.com/azurelinux/core:4-distroless",
         "mcr.microsoft.com/azurelinux/core:4-distroless-minimal"
@@ -39,7 +40,10 @@
       "description": "Azure Linux Python and Node.js images",
       "images": [
         "azurelinux/base/python",
-        "azurelinux/base/nodejs"
+        "azurelinux/base/nodejs",
+        "mcr.microsoft.com/azurelinux/catalog/python:3.14-azl4",
+        "mcr.microsoft.com/azurelinux/catalog/nodejs:22-azl4",
+        "mcr.microsoft.com/azurelinux/catalog/nodejs:24-azl4"
       ]
     },
     {
