@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:10:43Z",
+  "generatedAt": "2026-12-23T11:28:39Z",
   "topN": 20,
   "scannedRepositories": [
     {
@@ -582,6 +582,40 @@
     },
     {
       "rank": 1,
+      "language": "go",
+      "baseOS": "Azure Linux",
+      "name": "mcr.microsoft.com/oss/go/microsoft/golang:1.26-azurelinux3.0",
+      "version": "1.26.12",
+      "criticalVulnerabilities": 0,
+      "highVulnerabilities": 0,
+      "totalVulnerabilities": 0,
+      "sizeBytes": 890241024,
+      "sizeHuman": "849.0 MB",
+      "createdDate": "2026-12-23T10:17:38.727995016Z",
+      "digest": "sha256:44a6a753f08153c9ad6c8072d6203963255c15a1f5d7326b93316badac1498d3",
+      "pinnedReference": "mcr.microsoft.com/oss/go/microsoft/golang:1.26-azurelinux3.0@sha256:44a6a753f08153c9ad6c8072d6203963255c15a1f5d7326b93316badac1498d3",
+      "stableTag": "mcr.microsoft.com/oss/go/microsoft/golang:1.26",
+      "dockerfileFrom": "FROM mcr.microsoft.com/oss/go/microsoft/golang:1.26-azurelinux3.0@sha256:44a6a753f08153c9ad6c8072d6203963255c15a1f5d7326b93316badac1498d3"
+    },
+    {
+      "rank": 2,
+      "language": "go",
+      "baseOS": "Azure Linux",
+      "name": "mcr.microsoft.com/oss/go/microsoft/golang:1.25-azurelinux3.0",
+      "version": "1.25.14",
+      "criticalVulnerabilities": 3,
+      "highVulnerabilities": 155,
+      "totalVulnerabilities": 463,
+      "sizeBytes": 850395136,
+      "sizeHuman": "811.0 MB",
+      "createdDate": "2026-11-09T17:32:59.193268007Z",
+      "digest": "sha256:a5d4b744e9142c24601aef0d780820834a3d46d47e11a414dbef1a20f1d11fab",
+      "pinnedReference": "mcr.microsoft.com/oss/go/microsoft/golang:1.25-azurelinux3.0@sha256:a5d4b744e9142c24601aef0d780820834a3d46d47e11a414dbef1a20f1d11fab",
+      "stableTag": "mcr.microsoft.com/oss/go/microsoft/golang:1.25",
+      "dockerfileFrom": "FROM mcr.microsoft.com/oss/go/microsoft/golang:1.25-azurelinux3.0@sha256:a5d4b744e9142c24601aef0d780820834a3d46d47e11a414dbef1a20f1d11fab"
+    },
+    {
+      "rank": 1,
       "language": "java",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/openjdk/jdk:11-distroless",
@@ -591,11 +625,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 339738624,
       "sizeHuman": "324.0 MB",
-      "createdDate": "2026-12-21T09:29:10.771983033Z",
-      "digest": "sha256:5f6bf5ac35261fb04321d947387d3e0dbcf8c33f6866d81b8f3db77157559e25",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:5f6bf5ac35261fb04321d947387d3e0dbcf8c33f6866d81b8f3db77157559e25",
+      "createdDate": "2026-12-23T09:19:04.300991082Z",
+      "digest": "sha256:5e07d5f9ede5efe7df9c2a69296f14750ac0cecf0cdccb77df09897625f5e407",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:5e07d5f9ede5efe7df9c2a69296f14750ac0cecf0cdccb77df09897625f5e407",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:11.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:5f6bf5ac35261fb04321d947387d3e0dbcf8c33f6866d81b8f3db77157559e25"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:5e07d5f9ede5efe7df9c2a69296f14750ac0cecf0cdccb77df09897625f5e407"
     },
     {
       "rank": 2,
@@ -608,11 +642,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 342884352,
       "sizeHuman": "327.0 MB",
-      "createdDate": "2026-12-21T09:34:12.685061356Z",
-      "digest": "sha256:05d493da68e50338e1860590f2b88c617005e1fd9dd17925263785d13e1a0b91",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:05d493da68e50338e1860590f2b88c617005e1fd9dd17925263785d13e1a0b91",
+      "createdDate": "2026-12-23T09:28:54.226537575Z",
+      "digest": "sha256:5a890c6519da5d45838802efc4db5f78ce72a0a62178012476606d596b2cbfa4",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:5a890c6519da5d45838802efc4db5f78ce72a0a62178012476606d596b2cbfa4",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:17.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:05d493da68e50338e1860590f2b88c617005e1fd9dd17925263785d13e1a0b91"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:5a890c6519da5d45838802efc4db5f78ce72a0a62178012476606d596b2cbfa4"
     },
     {
       "rank": 3,
@@ -625,11 +659,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 372244480,
       "sizeHuman": "355.0 MB",
-      "createdDate": "2026-12-21T09:28:04.773284366Z",
-      "digest": "sha256:8a824305cbc60a517327a2cc7a9f7673f8a00074df90844598d5f7560e68c0fb",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:8a824305cbc60a517327a2cc7a9f7673f8a00074df90844598d5f7560e68c0fb",
+      "createdDate": "2026-12-23T09:28:42.3903256Z",
+      "digest": "sha256:8a479e1905709cdf9c7235ad4d0441cd0574e1bd422786486c8313530818c9bb",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:8a479e1905709cdf9c7235ad4d0441cd0574e1bd422786486c8313530818c9bb",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:21.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:8a824305cbc60a517327a2cc7a9f7673f8a00074df90844598d5f7560e68c0fb"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:8a479e1905709cdf9c7235ad4d0441cd0574e1bd422786486c8313530818c9bb"
     },
     {
       "rank": 4,
@@ -642,11 +676,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 419430400,
       "sizeHuman": "400.0 MB",
-      "createdDate": "2026-12-21T09:33:57.283607859Z",
-      "digest": "sha256:dfdff93ee258062f870a692b21a3e66d0919bf24e391f3e64f2b5afe4cc2f0fa",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:dfdff93ee258062f870a692b21a3e66d0919bf24e391f3e64f2b5afe4cc2f0fa",
+      "createdDate": "2026-12-23T09:23:31.277095159Z",
+      "digest": "sha256:6f5e5cf6db76ead1328025e6c41061347d8db4857856f7c21a6d1a0c63b96359",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:6f5e5cf6db76ead1328025e6c41061347d8db4857856f7c21a6d1a0c63b96359",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:25.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:dfdff93ee258062f870a692b21a3e66d0919bf24e391f3e64f2b5afe4cc2f0fa"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:6f5e5cf6db76ead1328025e6c41061347d8db4857856f7c21a6d1a0c63b96359"
     },
     {
       "rank": 5,
@@ -655,15 +689,15 @@
       "name": "mcr.microsoft.com/openjdk/jdk:21-azurelinux",
       "version": "21.0.13.1",
       "criticalVulnerabilities": 0,
-      "highVulnerabilities": 2,
-      "totalVulnerabilities": 2,
+      "highVulnerabilities": 0,
+      "totalVulnerabilities": 0,
       "sizeBytes": 507510784,
       "sizeHuman": "484.0 MB",
-      "createdDate": "2026-12-21T09:33:16.651338907Z",
-      "digest": "sha256:f1ce1f17e67e54ed209b17bfb4a3a537ea842a213c7dd0d7147c281771bb0001",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:f1ce1f17e67e54ed209b17bfb4a3a537ea842a213c7dd0d7147c281771bb0001",
+      "createdDate": "2026-12-23T09:22:51.728201684Z",
+      "digest": "sha256:187f492305cc9bfe801793350daf397879acd2bc34f40950a8e3707e652fcfa1",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:187f492305cc9bfe801793350daf397879acd2bc34f40950a8e3707e652fcfa1",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:21.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:f1ce1f17e67e54ed209b17bfb4a3a537ea842a213c7dd0d7147c281771bb0001"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:187f492305cc9bfe801793350daf397879acd2bc34f40950a8e3707e652fcfa1"
     },
     {
       "rank": 6,
@@ -672,15 +706,15 @@
       "name": "mcr.microsoft.com/openjdk/jdk:25-azurelinux",
       "version": "25.0.5.1",
       "criticalVulnerabilities": 0,
-      "highVulnerabilities": 2,
-      "totalVulnerabilities": 2,
+      "highVulnerabilities": 0,
+      "totalVulnerabilities": 0,
       "sizeBytes": 553648128,
       "sizeHuman": "528.0 MB",
-      "createdDate": "2026-12-21T09:33:12.65810559Z",
-      "digest": "sha256:68c237bed553fb21eeeccc4fffa5965eaacfadc62c86c8d315cf02872c691ac4",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:68c237bed553fb21eeeccc4fffa5965eaacfadc62c86c8d315cf02872c691ac4",
+      "createdDate": "2026-12-23T09:28:22.918360011Z",
+      "digest": "sha256:21c15f65c0453b2420566da320a0ad7a1e5c1cf517ec063a821f517f4de31b87",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:21c15f65c0453b2420566da320a0ad7a1e5c1cf517ec063a821f517f4de31b87",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:25.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:68c237bed553fb21eeeccc4fffa5965eaacfadc62c86c8d315cf02872c691ac4"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:21c15f65c0453b2420566da320a0ad7a1e5c1cf517ec063a821f517f4de31b87"
     },
     {
       "rank": 1,
@@ -690,14 +724,14 @@
       "version": "17.0.21.1",
       "criticalVulnerabilities": 0,
       "highVulnerabilities": 0,
-      "totalVulnerabilities": 134,
-      "sizeBytes": 460324864,
-      "sizeHuman": "439.0 MB",
-      "createdDate": "2026-12-21T09:19:16.181753287Z",
-      "digest": "sha256:29914b859444856bf2e91628964c9bcc816644f6dc04a86c078e9f2077c14dcb",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:29914b859444856bf2e91628964c9bcc816644f6dc04a86c078e9f2077c14dcb",
+      "totalVulnerabilities": 110,
+      "sizeBytes": 462422016,
+      "sizeHuman": "441.0 MB",
+      "createdDate": "2026-12-23T09:28:30.443094699Z",
+      "digest": "sha256:b59d555e9994ce323f0f0ad08039c24db3c6dd58fd1cd7ce9ab8b0f9862dab99",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:b59d555e9994ce323f0f0ad08039c24db3c6dd58fd1cd7ce9ab8b0f9862dab99",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:17.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:29914b859444856bf2e91628964c9bcc816644f6dc04a86c078e9f2077c14dcb"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:b59d555e9994ce323f0f0ad08039c24db3c6dd58fd1cd7ce9ab8b0f9862dab99"
     },
     {
       "rank": 2,
@@ -707,14 +741,14 @@
       "version": "21.0.13.1",
       "criticalVulnerabilities": 0,
       "highVulnerabilities": 0,
-      "totalVulnerabilities": 134,
-      "sizeBytes": 489684992,
-      "sizeHuman": "467.0 MB",
-      "createdDate": "2026-12-21T09:20:54.674733801Z",
-      "digest": "sha256:a785d81fcf24c46728143fb9bc38debaa33723fbbd12e4296407758e9d605b92",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:a785d81fcf24c46728143fb9bc38debaa33723fbbd12e4296407758e9d605b92",
+      "totalVulnerabilities": 110,
+      "sizeBytes": 490733568,
+      "sizeHuman": "468.0 MB",
+      "createdDate": "2026-12-23T09:25:00.458693056Z",
+      "digest": "sha256:639f891080faa73bbfe28a8b904848c4dc666b3fd7553f72ec33a92c108038b5",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:639f891080faa73bbfe28a8b904848c4dc666b3fd7553f72ec33a92c108038b5",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:21.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:a785d81fcf24c46728143fb9bc38debaa33723fbbd12e4296407758e9d605b92"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:639f891080faa73bbfe28a8b904848c4dc666b3fd7553f72ec33a92c108038b5"
     },
     {
       "rank": 3,
@@ -724,14 +758,14 @@
       "version": "25.0.5.1",
       "criticalVulnerabilities": 0,
       "highVulnerabilities": 0,
-      "totalVulnerabilities": 134,
-      "sizeBytes": 535822336,
-      "sizeHuman": "511.0 MB",
-      "createdDate": "2026-12-21T09:33:12.235658716Z",
-      "digest": "sha256:0a6ec55d50618f49e193cf230dee3671cbff21a45c21f26ccc7676f209bf6338",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:0a6ec55d50618f49e193cf230dee3671cbff21a45c21f26ccc7676f209bf6338",
+      "totalVulnerabilities": 110,
+      "sizeBytes": 536870912,
+      "sizeHuman": "512.0 MB",
+      "createdDate": "2026-12-23T09:29:06.242615989Z",
+      "digest": "sha256:854acf755fb14241d84fb0dcfc4828c214d239fa2f64a1a1c775872208bd1408",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:854acf755fb14241d84fb0dcfc4828c214d239fa2f64a1a1c775872208bd1408",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:25.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:0a6ec55d50618f49e193cf230dee3671cbff21a45c21f26ccc7676f209bf6338"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:854acf755fb14241d84fb0dcfc4828c214d239fa2f64a1a1c775872208bd1408"
     },
     {
       "rank": 1,
@@ -1158,40 +1192,6 @@
       "alternateTags": [
         ":3"
       ]
-    },
-    {
-      "rank": 1,
-      "language": "go",
-      "baseOS": "Azure Linux",
-      "name": "mcr.microsoft.com/oss/go/microsoft/golang:1.26-azurelinux3.0",
-      "version": "1.26.12",
-      "criticalVulnerabilities": 0,
-      "highVulnerabilities": 2,
-      "totalVulnerabilities": 2,
-      "sizeBytes": 890241024,
-      "sizeHuman": "849.0 MB",
-      "createdDate": "2026-12-21T10:17:00.696646654Z",
-      "digest": "sha256:7dba04f3e5218975f9766cd058b773ed85a6fe6416722347841d5b640d877a8e",
-      "pinnedReference": "mcr.microsoft.com/oss/go/microsoft/golang:1.26-azurelinux3.0@sha256:7dba04f3e5218975f9766cd058b773ed85a6fe6416722347841d5b640d877a8e",
-      "stableTag": "mcr.microsoft.com/oss/go/microsoft/golang:1.26",
-      "dockerfileFrom": "FROM mcr.microsoft.com/oss/go/microsoft/golang:1.26-azurelinux3.0@sha256:7dba04f3e5218975f9766cd058b773ed85a6fe6416722347841d5b640d877a8e"
-    },
-    {
-      "rank": 2,
-      "language": "go",
-      "baseOS": "Azure Linux",
-      "name": "mcr.microsoft.com/oss/go/microsoft/golang:1.25-azurelinux3.0",
-      "version": "1.25.14",
-      "criticalVulnerabilities": 3,
-      "highVulnerabilities": 155,
-      "totalVulnerabilities": 463,
-      "sizeBytes": 850395136,
-      "sizeHuman": "811.0 MB",
-      "createdDate": "2026-11-09T17:32:59.193268007Z",
-      "digest": "sha256:a5d4b744e9142c24601aef0d780820834a3d46d47e11a414dbef1a20f1d11fab",
-      "pinnedReference": "mcr.microsoft.com/oss/go/microsoft/golang:1.25-azurelinux3.0@sha256:a5d4b744e9142c24601aef0d780820834a3d46d47e11a414dbef1a20f1d11fab",
-      "stableTag": "mcr.microsoft.com/oss/go/microsoft/golang:1.25",
-      "dockerfileFrom": "FROM mcr.microsoft.com/oss/go/microsoft/golang:1.25-azurelinux3.0@sha256:a5d4b744e9142c24601aef0d780820834a3d46d47e11a414dbef1a20f1d11fab"
     },
     {
       "rank": 1,
