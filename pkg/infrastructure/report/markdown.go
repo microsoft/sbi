@@ -56,6 +56,7 @@ func GenerateReport(repo *database.Repository, outputPath string, topN int, repo
 		topNLabel = "All images"
 	}
 	fmt.Fprintf(&sb, "_Generated: %s. Criteria: lowest critical → high → total vulnerabilities → size. %s per language per base OS._\n\n", ts, topNLabel)
+	sb.WriteString("**Note:** A count of 0 means Trivy reported no vulnerabilities, not that the image has none. If Trivy has no advisories for the OS version or can't identify installed OS packages, counts may be too low and affect rankings.\n\n")
 	sb.WriteString("**Note:** Image sizes are based on Linux amd64 platform as reported by `docker images` on GitHub runners. Actual sizes may vary significantly on other platforms (macOS, Windows, etc.).\n\n")
 
 	if repoCfg != nil {

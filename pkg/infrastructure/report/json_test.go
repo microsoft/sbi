@@ -362,6 +362,10 @@ func TestGenerateMarkdownReport_BaseLanguageSection(t *testing.T) {
 	require.NoError(t, err)
 	content := string(data)
 
+	header, _, _ := strings.Cut(content, "\n## ")
+	assert.Contains(t, header, "A count of 0 means Trivy reported no vulnerabilities, not that the image has none.")
+	assert.Contains(t, header, "counts may be too low and affect rankings.")
+
 	// Python section should appear before Base section
 	pythonIdx := strings.Index(content, "## Python")
 	baseIdx := strings.Index(content, "## Base / No Runtime")
