@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:19:32Z",
+  "generatedAt": "2026-12-31T02:19:46Z",
   "topN": 20,
   "scannedRepositories": [
     {
@@ -166,11 +166,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 125829120,
       "sizeHuman": "120.0 MB",
-      "createdDate": "2026-12-22T20:27:28.352355027Z",
-      "digest": "sha256:3919f09cc381a6ae723fd50f99049a63386b1e93c3c870614585b743989d77cd",
-      "pinnedReference": "mcr.microsoft.com/dotnet/runtime:10.0-azurelinux4.0-distroless@sha256:3919f09cc381a6ae723fd50f99049a63386b1e93c3c870614585b743989d77cd",
+      "createdDate": "2026-12-31T00:29:44.883106777Z",
+      "digest": "sha256:1029e055277fffe1920a769c128a80e1904e792f14e262b15328263ca991ddb0",
+      "pinnedReference": "mcr.microsoft.com/dotnet/runtime:10.0-azurelinux4.0-distroless@sha256:1029e055277fffe1920a769c128a80e1904e792f14e262b15328263ca991ddb0",
       "stableTag": "mcr.microsoft.com/dotnet/runtime:10.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/runtime:10.0-azurelinux4.0-distroless@sha256:3919f09cc381a6ae723fd50f99049a63386b1e93c3c870614585b743989d77cd"
+      "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/runtime:10.0-azurelinux4.0-distroless@sha256:1029e055277fffe1920a769c128a80e1904e792f14e262b15328263ca991ddb0"
     },
     {
       "rank": 3,
@@ -200,11 +200,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 154140672,
       "sizeHuman": "147.0 MB",
-      "createdDate": "2026-12-22T20:27:47.154345335Z",
-      "digest": "sha256:bedbb3717280c288e2ae6d5ac5ab831bdd37c1babba48ebe15dcdf4b217a4118",
-      "pinnedReference": "mcr.microsoft.com/dotnet/aspnet:10.0-azurelinux4.0-distroless@sha256:bedbb3717280c288e2ae6d5ac5ab831bdd37c1babba48ebe15dcdf4b217a4118",
+      "createdDate": "2026-12-31T00:30:02.909735055Z",
+      "digest": "sha256:61716cd45937fa36f39a5206b9059f71600be47adab8642a754d79dd1ed8fdcf",
+      "pinnedReference": "mcr.microsoft.com/dotnet/aspnet:10.0-azurelinux4.0-distroless@sha256:61716cd45937fa36f39a5206b9059f71600be47adab8642a754d79dd1ed8fdcf",
       "stableTag": "mcr.microsoft.com/dotnet/aspnet:10.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/aspnet:10.0-azurelinux4.0-distroless@sha256:bedbb3717280c288e2ae6d5ac5ab831bdd37c1babba48ebe15dcdf4b217a4118"
+      "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/aspnet:10.0-azurelinux4.0-distroless@sha256:61716cd45937fa36f39a5206b9059f71600be47adab8642a754d79dd1ed8fdcf"
     },
     {
       "rank": 5,
@@ -217,11 +217,11 @@
       "totalVulnerabilities": 1,
       "sizeBytes": 988807168,
       "sizeHuman": "943.0 MB",
-      "createdDate": "2026-12-22T20:28:47.639563223Z",
-      "digest": "sha256:f64ac9e04bee5412dcaf15454bc93c8ddfe3a6ed6c9ca9528104fe6f5048f8ca",
-      "pinnedReference": "mcr.microsoft.com/dotnet/sdk:10.0-azurelinux4.0@sha256:f64ac9e04bee5412dcaf15454bc93c8ddfe3a6ed6c9ca9528104fe6f5048f8ca",
+      "createdDate": "2026-12-31T00:30:54.278053382Z",
+      "digest": "sha256:b99ab724520ec02ad8179320e1c734a621fbb44e6cfe22b332daa8c6681ec492",
+      "pinnedReference": "mcr.microsoft.com/dotnet/sdk:10.0-azurelinux4.0@sha256:b99ab724520ec02ad8179320e1c734a621fbb44e6cfe22b332daa8c6681ec492",
       "stableTag": "mcr.microsoft.com/dotnet/sdk:10.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/sdk:10.0-azurelinux4.0@sha256:f64ac9e04bee5412dcaf15454bc93c8ddfe3a6ed6c9ca9528104fe6f5048f8ca"
+      "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/sdk:10.0-azurelinux4.0@sha256:b99ab724520ec02ad8179320e1c734a621fbb44e6cfe22b332daa8c6681ec492"
     },
     {
       "rank": 6,
@@ -350,7 +350,7 @@
       "version": "8.0.34",
       "criticalVulnerabilities": 1,
       "highVulnerabilities": 29,
-      "totalVulnerabilities": 285,
+      "totalVulnerabilities": 293,
       "sizeBytes": 203423744,
       "sizeHuman": "194.0 MB",
       "createdDate": "2026-11-10T15:56:15.090569913Z",
@@ -367,7 +367,7 @@
       "version": "8.0.34",
       "criticalVulnerabilities": 1,
       "highVulnerabilities": 29,
-      "totalVulnerabilities": 285,
+      "totalVulnerabilities": 293,
       "sizeBytes": 228589568,
       "sizeHuman": "218.0 MB",
       "createdDate": "2026-11-10T15:56:19.940311013Z",
@@ -384,7 +384,7 @@
       "version": "8.0.428",
       "criticalVulnerabilities": 1,
       "highVulnerabilities": 145,
-      "totalVulnerabilities": 673,
+      "totalVulnerabilities": 681,
       "sizeBytes": 910163968,
       "sizeHuman": "868.0 MB",
       "createdDate": "2026-11-10T15:56:56.382848203Z",
@@ -591,11 +591,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 894435328,
       "sizeHuman": "853.0 MB",
-      "createdDate": "2026-12-28T10:18:31.811763301Z",
-      "digest": "sha256:fc6559d4fc8753d72eb2c63aa65fb2c2b23fc1677af8b1cc720932acac7fd5e4",
-      "pinnedReference": "mcr.microsoft.com/oss/go/microsoft/golang:1.26-azurelinux3.0@sha256:fc6559d4fc8753d72eb2c63aa65fb2c2b23fc1677af8b1cc720932acac7fd5e4",
+      "createdDate": "2026-12-30T10:17:17.869629252Z",
+      "digest": "sha256:aaaece891535510fc30376e464b827ac9b70b00ecdc5e52f62fc3c59c6777523",
+      "pinnedReference": "mcr.microsoft.com/oss/go/microsoft/golang:1.26-azurelinux3.0@sha256:aaaece891535510fc30376e464b827ac9b70b00ecdc5e52f62fc3c59c6777523",
       "stableTag": "mcr.microsoft.com/oss/go/microsoft/golang:1.26",
-      "dockerfileFrom": "FROM mcr.microsoft.com/oss/go/microsoft/golang:1.26-azurelinux3.0@sha256:fc6559d4fc8753d72eb2c63aa65fb2c2b23fc1677af8b1cc720932acac7fd5e4"
+      "dockerfileFrom": "FROM mcr.microsoft.com/oss/go/microsoft/golang:1.26-azurelinux3.0@sha256:aaaece891535510fc30376e464b827ac9b70b00ecdc5e52f62fc3c59c6777523"
     },
     {
       "rank": 2,
@@ -625,11 +625,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 339738624,
       "sizeHuman": "324.0 MB",
-      "createdDate": "2026-12-30T00:51:36.540031402Z",
-      "digest": "sha256:502ec30f0b9a722524bfabe867184a09dd68732679fbc7f6e6f2e851922e583a",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:502ec30f0b9a722524bfabe867184a09dd68732679fbc7f6e6f2e851922e583a",
+      "createdDate": "2026-12-30T09:27:10.910289627Z",
+      "digest": "sha256:29c0c256d3d8cd7019a850f7bc5d190fbf49ab106cc90a6fd8e111dab75d2814",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:29c0c256d3d8cd7019a850f7bc5d190fbf49ab106cc90a6fd8e111dab75d2814",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:11.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:502ec30f0b9a722524bfabe867184a09dd68732679fbc7f6e6f2e851922e583a"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:29c0c256d3d8cd7019a850f7bc5d190fbf49ab106cc90a6fd8e111dab75d2814"
     },
     {
       "rank": 2,
@@ -642,11 +642,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 342884352,
       "sizeHuman": "327.0 MB",
-      "createdDate": "2026-12-30T00:52:02.133847757Z",
-      "digest": "sha256:bf3b4b3b3cd8371ef1632f362ee44558d9f4ae6f0d0d9d14d0d9ebae7a0a5bd8",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:bf3b4b3b3cd8371ef1632f362ee44558d9f4ae6f0d0d9d14d0d9ebae7a0a5bd8",
+      "createdDate": "2026-12-30T09:17:35.987025266Z",
+      "digest": "sha256:a76597b62df314c3b7fa8ed7ff3614133edc5784116fd1e05a971fbfa5a2162a",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:a76597b62df314c3b7fa8ed7ff3614133edc5784116fd1e05a971fbfa5a2162a",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:17.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:bf3b4b3b3cd8371ef1632f362ee44558d9f4ae6f0d0d9d14d0d9ebae7a0a5bd8"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:a76597b62df314c3b7fa8ed7ff3614133edc5784116fd1e05a971fbfa5a2162a"
     },
     {
       "rank": 3,
@@ -659,11 +659,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 372244480,
       "sizeHuman": "355.0 MB",
-      "createdDate": "2026-12-30T00:51:13.690265741Z",
-      "digest": "sha256:8b3a73713edacc52fa9c8a9d9982eec197f2880c8176cbbf58f5664e2568cf87",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:8b3a73713edacc52fa9c8a9d9982eec197f2880c8176cbbf58f5664e2568cf87",
+      "createdDate": "2026-12-30T09:23:07.32428034Z",
+      "digest": "sha256:c0a85d1f22043f3a52e509349743c2089f6fbe1ff2f6265b93aee19000870bc7",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:c0a85d1f22043f3a52e509349743c2089f6fbe1ff2f6265b93aee19000870bc7",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:21.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:8b3a73713edacc52fa9c8a9d9982eec197f2880c8176cbbf58f5664e2568cf87"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:c0a85d1f22043f3a52e509349743c2089f6fbe1ff2f6265b93aee19000870bc7"
     },
     {
       "rank": 4,
@@ -676,11 +676,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 419430400,
       "sizeHuman": "400.0 MB",
-      "createdDate": "2026-12-30T00:52:35.884668336Z",
-      "digest": "sha256:7b86db30b1b6ff12ce44f4ae943e062c5e4c2f1221bf87cb0b7d9754c3e6e537",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:7b86db30b1b6ff12ce44f4ae943e062c5e4c2f1221bf87cb0b7d9754c3e6e537",
+      "createdDate": "2026-12-30T09:23:25.149714912Z",
+      "digest": "sha256:1cbd02ea64a9330c9076a4d9dfc062060ed81dae2b28cf7ab329387d439be915",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:1cbd02ea64a9330c9076a4d9dfc062060ed81dae2b28cf7ab329387d439be915",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:25.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:7b86db30b1b6ff12ce44f4ae943e062c5e4c2f1221bf87cb0b7d9754c3e6e537"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:1cbd02ea64a9330c9076a4d9dfc062060ed81dae2b28cf7ab329387d439be915"
     },
     {
       "rank": 5,
@@ -693,11 +693,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 510656512,
       "sizeHuman": "487.0 MB",
-      "createdDate": "2026-12-30T00:52:38.04731479Z",
-      "digest": "sha256:c8d808fc94a66e5c43ca3ad41007756f425b9b7d367fe4727e0b69df3a36e6d0",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:c8d808fc94a66e5c43ca3ad41007756f425b9b7d367fe4727e0b69df3a36e6d0",
+      "createdDate": "2026-12-30T09:21:39.963612355Z",
+      "digest": "sha256:7a217fb9a4e91d77e4355d2a5cf0f35072ac5e1fd22eb6988a546abff59f04c5",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:7a217fb9a4e91d77e4355d2a5cf0f35072ac5e1fd22eb6988a546abff59f04c5",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:21.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:c8d808fc94a66e5c43ca3ad41007756f425b9b7d367fe4727e0b69df3a36e6d0"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:7a217fb9a4e91d77e4355d2a5cf0f35072ac5e1fd22eb6988a546abff59f04c5"
     },
     {
       "rank": 6,
@@ -710,11 +710,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 556793856,
       "sizeHuman": "531.0 MB",
-      "createdDate": "2026-12-30T00:51:59.884871259Z",
-      "digest": "sha256:8fa19640501fcee29febf221771191396e266b167ce31a0c34414c455c57392d",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:8fa19640501fcee29febf221771191396e266b167ce31a0c34414c455c57392d",
+      "createdDate": "2026-12-30T09:27:09.695555167Z",
+      "digest": "sha256:c766e5ec413657b324d03f854e29b9c807f2967b6ed69fa67cd5adf75fc5c74b",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:c766e5ec413657b324d03f854e29b9c807f2967b6ed69fa67cd5adf75fc5c74b",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:25.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:8fa19640501fcee29febf221771191396e266b167ce31a0c34414c455c57392d"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:c766e5ec413657b324d03f854e29b9c807f2967b6ed69fa67cd5adf75fc5c74b"
     },
     {
       "rank": 1,
@@ -727,11 +727,11 @@
       "totalVulnerabilities": 104,
       "sizeBytes": 478150656,
       "sizeHuman": "456.0 MB",
-      "createdDate": "2026-12-30T00:50:46.239886656Z",
-      "digest": "sha256:4f0520b6e1f430458f6b084aafc8ad37f06821255b5ae690537a4157526165aa",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:4f0520b6e1f430458f6b084aafc8ad37f06821255b5ae690537a4157526165aa",
+      "createdDate": "2026-12-30T09:26:33.391224703Z",
+      "digest": "sha256:694e6874b9efb2634c394f84a55aa3a5d8deb588db59c30d5ba04632424e9dfc",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:694e6874b9efb2634c394f84a55aa3a5d8deb588db59c30d5ba04632424e9dfc",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:17.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:4f0520b6e1f430458f6b084aafc8ad37f06821255b5ae690537a4157526165aa"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:694e6874b9efb2634c394f84a55aa3a5d8deb588db59c30d5ba04632424e9dfc"
     },
     {
       "rank": 2,
@@ -744,11 +744,11 @@
       "totalVulnerabilities": 104,
       "sizeBytes": 507510784,
       "sizeHuman": "484.0 MB",
-      "createdDate": "2026-12-30T00:51:19.033451521Z",
-      "digest": "sha256:678466234ef8ea543d9a517fe035948eb7702578b6647b91222ae23a88886fdf",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:678466234ef8ea543d9a517fe035948eb7702578b6647b91222ae23a88886fdf",
+      "createdDate": "2026-12-30T09:34:43.529325576Z",
+      "digest": "sha256:0fe5d70ccc573f09ab56426215533bf67661dd99dffab47d59158bc4d7397590",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:0fe5d70ccc573f09ab56426215533bf67661dd99dffab47d59158bc4d7397590",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:21.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:678466234ef8ea543d9a517fe035948eb7702578b6647b91222ae23a88886fdf"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:0fe5d70ccc573f09ab56426215533bf67661dd99dffab47d59158bc4d7397590"
     },
     {
       "rank": 3,
@@ -761,11 +761,11 @@
       "totalVulnerabilities": 104,
       "sizeBytes": 553648128,
       "sizeHuman": "528.0 MB",
-      "createdDate": "2026-12-30T00:52:02.061788998Z",
-      "digest": "sha256:5d27bcbfbbf8109f8587252c2dd68fc1e5802fd07f5bb5fe4eafa4b317a44322",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:5d27bcbfbbf8109f8587252c2dd68fc1e5802fd07f5bb5fe4eafa4b317a44322",
+      "createdDate": "2026-12-30T09:32:20.516742475Z",
+      "digest": "sha256:10e859984de12d904fff8a6885f0923dcdae4c42417b863ee93daa68f076340a",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:10e859984de12d904fff8a6885f0923dcdae4c42417b863ee93daa68f076340a",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:25.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:5d27bcbfbbf8109f8587252c2dd68fc1e5802fd07f5bb5fe4eafa4b317a44322"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:10e859984de12d904fff8a6885f0923dcdae4c42417b863ee93daa68f076340a"
     },
     {
       "rank": 1,
@@ -792,14 +792,14 @@
       "version": "24.24.0",
       "criticalVulnerabilities": 0,
       "highVulnerabilities": 23,
-      "totalVulnerabilities": 29,
+      "totalVulnerabilities": 41,
       "sizeBytes": 190840832,
       "sizeHuman": "182.0 MB",
-      "createdDate": "2026-12-22T03:38:41.758789262Z",
-      "digest": "sha256:0b8123979ff5a8c90f977e573a0f008237a4e99813ada99eaf45a56a9424c239",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/catalog/nodejs:24-azl4@sha256:0b8123979ff5a8c90f977e573a0f008237a4e99813ada99eaf45a56a9424c239",
+      "createdDate": "2026-12-30T03:39:10.034345127Z",
+      "digest": "sha256:5e8d3420a433e03b6a1a1042141e1cc4d86b1a55cf92bf983ef7abcb81b0af66",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/catalog/nodejs:24-azl4@sha256:5e8d3420a433e03b6a1a1042141e1cc4d86b1a55cf92bf983ef7abcb81b0af66",
       "stableTag": "mcr.microsoft.com/azurelinux/catalog/nodejs:24.24",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/catalog/nodejs:24-azl4@sha256:0b8123979ff5a8c90f977e573a0f008237a4e99813ada99eaf45a56a9424c239"
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/catalog/nodejs:24-azl4@sha256:5e8d3420a433e03b6a1a1042141e1cc4d86b1a55cf92bf983ef7abcb81b0af66"
     },
     {
       "rank": 3,
@@ -846,7 +846,7 @@
       "version": "24.23.0",
       "criticalVulnerabilities": 0,
       "highVulnerabilities": 44,
-      "totalVulnerabilities": 110,
+      "totalVulnerabilities": 122,
       "sizeBytes": 166723584,
       "sizeHuman": "159.0 MB",
       "createdDate": "2026-12-07T17:17:22.49623788Z",
@@ -866,7 +866,7 @@
       "version": "24.23.0",
       "criticalVulnerabilities": 0,
       "highVulnerabilities": 44,
-      "totalVulnerabilities": 110,
+      "totalVulnerabilities": 122,
       "sizeBytes": 166723584,
       "sizeHuman": "159.0 MB",
       "createdDate": "2026-12-07T17:12:04.953489095Z",
@@ -886,7 +886,7 @@
       "version": "24.22.3",
       "criticalVulnerabilities": 0,
       "highVulnerabilities": 55,
-      "totalVulnerabilities": 141,
+      "totalVulnerabilities": 153,
       "sizeBytes": 166723584,
       "sizeHuman": "159.0 MB",
       "createdDate": "2026-12-01T22:45:56.534132287Z",
@@ -903,7 +903,7 @@
       "version": "24.22.3",
       "criticalVulnerabilities": 0,
       "highVulnerabilities": 55,
-      "totalVulnerabilities": 141,
+      "totalVulnerabilities": 153,
       "sizeBytes": 166723584,
       "sizeHuman": "159.0 MB",
       "createdDate": "2026-12-01T22:42:35.09785175Z",
@@ -920,7 +920,7 @@
       "version": "24.21.0",
       "criticalVulnerabilities": 4,
       "highVulnerabilities": 73,
-      "totalVulnerabilities": 213,
+      "totalVulnerabilities": 225,
       "sizeBytes": 165675008,
       "sizeHuman": "158.0 MB",
       "createdDate": "2026-10-16T01:38:45.740216238Z",
@@ -937,7 +937,7 @@
       "version": "24.21.0",
       "criticalVulnerabilities": 4,
       "highVulnerabilities": 73,
-      "totalVulnerabilities": 213,
+      "totalVulnerabilities": 225,
       "sizeBytes": 165675008,
       "sizeHuman": "158.0 MB",
       "createdDate": "2026-10-16T01:35:35.238581036Z",
@@ -954,7 +954,7 @@
       "version": "24.20.0",
       "criticalVulnerabilities": 4,
       "highVulnerabilities": 85,
-      "totalVulnerabilities": 272,
+      "totalVulnerabilities": 284,
       "sizeBytes": 165675008,
       "sizeHuman": "158.0 MB",
       "createdDate": "2026-09-11T20:46:33.973069394Z",
@@ -971,7 +971,7 @@
       "version": "24.20.0",
       "criticalVulnerabilities": 4,
       "highVulnerabilities": 85,
-      "totalVulnerabilities": 272,
+      "totalVulnerabilities": 284,
       "sizeBytes": 165675008,
       "sizeHuman": "158.0 MB",
       "createdDate": "2026-09-11T20:41:27.814631182Z",
@@ -988,7 +988,7 @@
       "version": "24.18.1",
       "criticalVulnerabilities": 5,
       "highVulnerabilities": 91,
-      "totalVulnerabilities": 301,
+      "totalVulnerabilities": 313,
       "sizeBytes": 164626432,
       "sizeHuman": "157.0 MB",
       "createdDate": "2026-08-25T20:00:41.490025352Z",
@@ -1005,7 +1005,7 @@
       "version": "24.18.1",
       "criticalVulnerabilities": 5,
       "highVulnerabilities": 91,
-      "totalVulnerabilities": 301,
+      "totalVulnerabilities": 313,
       "sizeBytes": 164626432,
       "sizeHuman": "157.0 MB",
       "createdDate": "2026-08-25T19:57:57.407450421Z",
@@ -1022,7 +1022,7 @@
       "version": "24.13.0",
       "criticalVulnerabilities": 5,
       "highVulnerabilities": 93,
-      "totalVulnerabilities": 243,
+      "totalVulnerabilities": 256,
       "sizeBytes": 128974848,
       "sizeHuman": "123.0 MB",
       "createdDate": "2026-04-01T10:15:21.133766894Z",
@@ -1039,7 +1039,7 @@
       "version": "24.13.0",
       "criticalVulnerabilities": 5,
       "highVulnerabilities": 93,
-      "totalVulnerabilities": 243,
+      "totalVulnerabilities": 256,
       "sizeBytes": 128974848,
       "sizeHuman": "123.0 MB",
       "createdDate": "2026-04-01T10:11:22.621722506Z",
@@ -1073,7 +1073,7 @@
       "version": "24.17.0",
       "criticalVulnerabilities": 5,
       "highVulnerabilities": 95,
-      "totalVulnerabilities": 318,
+      "totalVulnerabilities": 330,
       "sizeBytes": 163577856,
       "sizeHuman": "156.0 MB",
       "createdDate": "2026-07-22T05:54:20.060988366Z",
@@ -1090,7 +1090,7 @@
       "version": "24.17.0",
       "criticalVulnerabilities": 5,
       "highVulnerabilities": 95,
-      "totalVulnerabilities": 318,
+      "totalVulnerabilities": 330,
       "sizeBytes": 163577856,
       "sizeHuman": "156.0 MB",
       "createdDate": "2026-07-22T05:51:24.673213795Z",
@@ -1107,7 +1107,7 @@
       "version": "24.14.1",
       "criticalVulnerabilities": 5,
       "highVulnerabilities": 122,
-      "totalVulnerabilities": 385,
+      "totalVulnerabilities": 397,
       "sizeBytes": 160432128,
       "sizeHuman": "153.0 MB",
       "createdDate": "2026-06-19T09:17:56.114847114Z",
@@ -1127,11 +1127,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 93218406,
       "sizeHuman": "88.9 MB",
-      "createdDate": "2026-12-22T03:38:37.248463522Z",
-      "digest": "sha256:090e939ac57eac3cfc63dbd7277e6f9ecee6f3ed3a2e71d51858e19acfa3c9c4",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/catalog/python:3.14-azl4@sha256:090e939ac57eac3cfc63dbd7277e6f9ecee6f3ed3a2e71d51858e19acfa3c9c4",
+      "createdDate": "2026-12-30T03:39:08.507323922Z",
+      "digest": "sha256:d2026765486d29c33a66a684ada6c959760825636519cb63cfdfa3eee598a7a9",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/catalog/python:3.14-azl4@sha256:d2026765486d29c33a66a684ada6c959760825636519cb63cfdfa3eee598a7a9",
       "stableTag": "mcr.microsoft.com/azurelinux/catalog/python:3.14",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/catalog/python:3.14-azl4@sha256:090e939ac57eac3cfc63dbd7277e6f9ecee6f3ed3a2e71d51858e19acfa3c9c4"
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/catalog/python:3.14-azl4@sha256:d2026765486d29c33a66a684ada6c959760825636519cb63cfdfa3eee598a7a9"
     },
     {
       "rank": 2,
@@ -1238,11 +1238,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 4152360,
       "sizeHuman": "4.0 MB",
-      "createdDate": "2026-12-22T03:38:44.998801701Z",
-      "digest": "sha256:7a881d62ab37b8481cf4456a264289a74483e7b254bf9c1bf0221d958a05e511",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/catalog/busybox:1.37-azl4@sha256:7a881d62ab37b8481cf4456a264289a74483e7b254bf9c1bf0221d958a05e511",
+      "createdDate": "2026-12-30T03:39:23.92645462Z",
+      "digest": "sha256:11a583e931c0520c5af48964e3959d7148635be92cc9e665b270f3381b2b10c4",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/catalog/busybox:1.37-azl4@sha256:11a583e931c0520c5af48964e3959d7148635be92cc9e665b270f3381b2b10c4",
       "stableTag": "mcr.microsoft.com/azurelinux/catalog/busybox:1.37-azl4",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/catalog/busybox:1.37-azl4@sha256:7a881d62ab37b8481cf4456a264289a74483e7b254bf9c1bf0221d958a05e511"
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/catalog/busybox:1.37-azl4@sha256:11a583e931c0520c5af48964e3959d7148635be92cc9e665b270f3381b2b10c4"
     },
     {
       "rank": 3,
@@ -1255,11 +1255,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 4288675,
       "sizeHuman": "4.1 MB",
-      "createdDate": "2026-12-22T03:38:42.744267295Z",
-      "digest": "sha256:9b958e14423e8f76d68ab21b9847f7034fb67efc515832511295c2d2a6a2920b",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/core:4-distroless-minimal@sha256:9b958e14423e8f76d68ab21b9847f7034fb67efc515832511295c2d2a6a2920b",
+      "createdDate": "2026-12-30T03:39:12.685972294Z",
+      "digest": "sha256:03b997244d1346ba4825558784557f8cd5e1f4a6eddf11dd6cfed42899008e78",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/core:4-distroless-minimal@sha256:03b997244d1346ba4825558784557f8cd5e1f4a6eddf11dd6cfed42899008e78",
       "stableTag": "mcr.microsoft.com/azurelinux/core:4-distroless-minimal",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/core:4-distroless-minimal@sha256:9b958e14423e8f76d68ab21b9847f7034fb67efc515832511295c2d2a6a2920b"
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/core:4-distroless-minimal@sha256:03b997244d1346ba4825558784557f8cd5e1f4a6eddf11dd6cfed42899008e78"
     },
     {
       "rank": 4,
@@ -1289,11 +1289,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 22334668,
       "sizeHuman": "21.3 MB",
-      "createdDate": "2026-12-22T03:38:42.336739493Z",
-      "digest": "sha256:86361014d1b59bdc9cce11ff4a9650b8cef7ad18796e028835cf38b4c17de684",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/core:4-distroless@sha256:86361014d1b59bdc9cce11ff4a9650b8cef7ad18796e028835cf38b4c17de684",
+      "createdDate": "2026-12-30T03:39:18.020345077Z",
+      "digest": "sha256:b251307426fa648eb4ba7a25cdb9adb7ae376735529b54bb4148af87bde5c463",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/core:4-distroless@sha256:b251307426fa648eb4ba7a25cdb9adb7ae376735529b54bb4148af87bde5c463",
       "stableTag": "mcr.microsoft.com/azurelinux/core:4-distroless",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/core:4-distroless@sha256:86361014d1b59bdc9cce11ff4a9650b8cef7ad18796e028835cf38b4c17de684"
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/core:4-distroless@sha256:b251307426fa648eb4ba7a25cdb9adb7ae376735529b54bb4148af87bde5c463"
     },
     {
       "rank": 6,
@@ -1338,13 +1338,13 @@
       "criticalVulnerabilities": 0,
       "highVulnerabilities": 0,
       "totalVulnerabilities": 0,
-      "sizeBytes": 38587596,
-      "sizeHuman": "36.8 MB",
-      "createdDate": "2026-12-22T20:26:47.68582123Z",
-      "digest": "sha256:d9dabedd52a9ef0d5eea7d37a9cb15910e28a41e951cd11d47351977029bb5f2",
-      "pinnedReference": "mcr.microsoft.com/dotnet/runtime-deps:10.0-azurelinux4.0-distroless@sha256:d9dabedd52a9ef0d5eea7d37a9cb15910e28a41e951cd11d47351977029bb5f2",
+      "sizeBytes": 38482739,
+      "sizeHuman": "36.7 MB",
+      "createdDate": "2026-12-31T00:29:04.986264357Z",
+      "digest": "sha256:be4fd4b6de07bcc46bebab6e74ee64cacb9ff5d218ec4e37cbcf084d742a0793",
+      "pinnedReference": "mcr.microsoft.com/dotnet/runtime-deps:10.0-azurelinux4.0-distroless@sha256:be4fd4b6de07bcc46bebab6e74ee64cacb9ff5d218ec4e37cbcf084d742a0793",
       "stableTag": "mcr.microsoft.com/dotnet/runtime-deps:10.0-azurelinux4.0-distroless",
-      "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/runtime-deps:10.0-azurelinux4.0-distroless@sha256:d9dabedd52a9ef0d5eea7d37a9cb15910e28a41e951cd11d47351977029bb5f2"
+      "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/runtime-deps:10.0-azurelinux4.0-distroless@sha256:be4fd4b6de07bcc46bebab6e74ee64cacb9ff5d218ec4e37cbcf084d742a0793"
     },
     {
       "rank": 9,
@@ -1357,11 +1357,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 77804339,
       "sizeHuman": "74.2 MB",
-      "createdDate": "2026-12-22T03:38:42.811274909Z",
-      "digest": "sha256:52b703b16f917620c0d131d74d11921c31961371df87572b635575fa616d32e1",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/core:4@sha256:52b703b16f917620c0d131d74d11921c31961371df87572b635575fa616d32e1",
+      "createdDate": "2026-12-30T03:39:08.358181827Z",
+      "digest": "sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/core:4@sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749",
       "stableTag": "mcr.microsoft.com/azurelinux/core:4",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/core:4@sha256:52b703b16f917620c0d131d74d11921c31961371df87572b635575fa616d32e1"
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/core:4@sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749"
     },
     {
       "rank": 10,
