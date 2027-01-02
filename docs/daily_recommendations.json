@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:21:28Z",
+  "generatedAt": "2027-01-02T02:18:05Z",
   "topN": 20,
   "scannedRepositories": [
     {
@@ -227,6 +227,23 @@
       "rank": 6,
       "language": "dotnet",
       "baseOS": "Azure Linux",
+      "name": "mcr.microsoft.com/dotnet/sdk:10.0-azurelinux3.0",
+      "version": "10.0.405",
+      "criticalVulnerabilities": 0,
+      "highVulnerabilities": 1,
+      "totalVulnerabilities": 1,
+      "sizeBytes": 1003487232,
+      "sizeHuman": "957.0 MB",
+      "createdDate": "2027-01-01T16:32:14.587363694Z",
+      "digest": "sha256:84b58ab4453c6902675bb8720892862e14bfb3766116ca062ae7e5c072f9e779",
+      "pinnedReference": "mcr.microsoft.com/dotnet/sdk:10.0-azurelinux3.0@sha256:84b58ab4453c6902675bb8720892862e14bfb3766116ca062ae7e5c072f9e779",
+      "stableTag": "mcr.microsoft.com/dotnet/sdk:10.0",
+      "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/sdk:10.0-azurelinux3.0@sha256:84b58ab4453c6902675bb8720892862e14bfb3766116ca062ae7e5c072f9e779"
+    },
+    {
+      "rank": 7,
+      "language": "dotnet",
+      "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/dotnet/runtime:8.0-azurelinux3.0-distroless",
       "version": "8.0.34",
       "criticalVulnerabilities": 0,
@@ -241,7 +258,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/runtime:8.0-azurelinux3.0-distroless@sha256:c67eb11d6d5a6275561190f3e842d5f1172212ba52e32181eb379ec8ef3000fe"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "language": "dotnet",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/dotnet/runtime:9.0-azurelinux3.0-distroless",
@@ -258,7 +275,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/runtime:9.0-azurelinux3.0-distroless@sha256:b48c851f943e086425c2a16c79553337f678eede0634ccf5ce597b3db0ab4fa0"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "language": "dotnet",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/dotnet/aspnet:8.0-azurelinux3.0-distroless",
@@ -275,7 +292,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/aspnet:8.0-azurelinux3.0-distroless@sha256:9cc006d455a547ce9f45370f482454e78cdd2940ea31e89fd79ca9f0a87e15b6"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "language": "dotnet",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/dotnet/aspnet:9.0-azurelinux3.0-distroless",
@@ -290,23 +307,6 @@
       "pinnedReference": "mcr.microsoft.com/dotnet/aspnet:9.0-azurelinux3.0-distroless@sha256:55738825e1888742f8b214b32a2cbc4d94d849aa57f0bf15c31974bdab0e1cc3",
       "stableTag": "mcr.microsoft.com/dotnet/aspnet:9.0",
       "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/aspnet:9.0-azurelinux3.0-distroless@sha256:55738825e1888742f8b214b32a2cbc4d94d849aa57f0bf15c31974bdab0e1cc3"
-    },
-    {
-      "rank": 10,
-      "language": "dotnet",
-      "baseOS": "Azure Linux",
-      "name": "mcr.microsoft.com/dotnet/sdk:10.0-azurelinux3.0",
-      "version": "10.0.405",
-      "criticalVulnerabilities": 0,
-      "highVulnerabilities": 53,
-      "totalVulnerabilities": 110,
-      "sizeBytes": 1003487232,
-      "sizeHuman": "957.0 MB",
-      "createdDate": "2026-12-09T20:35:43.173900768Z",
-      "digest": "sha256:aa3133453686c0b46e594991b9ab14316a411273f00ae8ff9025f1a1f6c1d611",
-      "pinnedReference": "mcr.microsoft.com/dotnet/sdk:10.0-azurelinux3.0@sha256:aa3133453686c0b46e594991b9ab14316a411273f00ae8ff9025f1a1f6c1d611",
-      "stableTag": "mcr.microsoft.com/dotnet/sdk:10.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/dotnet/sdk:10.0-azurelinux3.0@sha256:aa3133453686c0b46e594991b9ab14316a411273f00ae8ff9025f1a1f6c1d611"
     },
     {
       "rank": 11,
@@ -625,11 +625,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 339738624,
       "sizeHuman": "324.0 MB",
-      "createdDate": "2026-12-30T09:27:10.910289627Z",
-      "digest": "sha256:29c0c256d3d8cd7019a850f7bc5d190fbf49ab106cc90a6fd8e111dab75d2814",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:29c0c256d3d8cd7019a850f7bc5d190fbf49ab106cc90a6fd8e111dab75d2814",
+      "createdDate": "2027-01-01T09:28:28.941125296Z",
+      "digest": "sha256:ddf27fe67bef45af95067644199324b5aedb38ec754e552ffd1f2241a546d87d",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:ddf27fe67bef45af95067644199324b5aedb38ec754e552ffd1f2241a546d87d",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:11.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:29c0c256d3d8cd7019a850f7bc5d190fbf49ab106cc90a6fd8e111dab75d2814"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:ddf27fe67bef45af95067644199324b5aedb38ec754e552ffd1f2241a546d87d"
     },
     {
       "rank": 2,
@@ -642,11 +642,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 342884352,
       "sizeHuman": "327.0 MB",
-      "createdDate": "2026-12-30T09:17:35.987025266Z",
-      "digest": "sha256:a76597b62df314c3b7fa8ed7ff3614133edc5784116fd1e05a971fbfa5a2162a",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:a76597b62df314c3b7fa8ed7ff3614133edc5784116fd1e05a971fbfa5a2162a",
+      "createdDate": "2027-01-01T09:22:33.272926052Z",
+      "digest": "sha256:2d65bb2cfaf6aac4a0bbf318deeb9eca21ed6bf502219642f225b0f4300fb940",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:2d65bb2cfaf6aac4a0bbf318deeb9eca21ed6bf502219642f225b0f4300fb940",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:17.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:a76597b62df314c3b7fa8ed7ff3614133edc5784116fd1e05a971fbfa5a2162a"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:2d65bb2cfaf6aac4a0bbf318deeb9eca21ed6bf502219642f225b0f4300fb940"
     },
     {
       "rank": 3,
@@ -659,11 +659,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 372244480,
       "sizeHuman": "355.0 MB",
-      "createdDate": "2026-12-30T09:23:07.32428034Z",
-      "digest": "sha256:c0a85d1f22043f3a52e509349743c2089f6fbe1ff2f6265b93aee19000870bc7",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:c0a85d1f22043f3a52e509349743c2089f6fbe1ff2f6265b93aee19000870bc7",
+      "createdDate": "2027-01-01T09:23:35.67452918Z",
+      "digest": "sha256:f8a2628ead2c07b4f664dde5b28d6f6a1b99da39bfbb8f29fbb97d458753acb0",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:f8a2628ead2c07b4f664dde5b28d6f6a1b99da39bfbb8f29fbb97d458753acb0",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:21.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:c0a85d1f22043f3a52e509349743c2089f6fbe1ff2f6265b93aee19000870bc7"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:f8a2628ead2c07b4f664dde5b28d6f6a1b99da39bfbb8f29fbb97d458753acb0"
     },
     {
       "rank": 4,
@@ -676,11 +676,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 419430400,
       "sizeHuman": "400.0 MB",
-      "createdDate": "2026-12-30T09:23:25.149714912Z",
-      "digest": "sha256:1cbd02ea64a9330c9076a4d9dfc062060ed81dae2b28cf7ab329387d439be915",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:1cbd02ea64a9330c9076a4d9dfc062060ed81dae2b28cf7ab329387d439be915",
+      "createdDate": "2027-01-01T09:27:41.759110909Z",
+      "digest": "sha256:641fa6acfe837ae95cbca43e40079abb66cd3d4cae0738bc7130bd8d8ecbecfb",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:641fa6acfe837ae95cbca43e40079abb66cd3d4cae0738bc7130bd8d8ecbecfb",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:25.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:1cbd02ea64a9330c9076a4d9dfc062060ed81dae2b28cf7ab329387d439be915"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:641fa6acfe837ae95cbca43e40079abb66cd3d4cae0738bc7130bd8d8ecbecfb"
     },
     {
       "rank": 5,
@@ -693,11 +693,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 510656512,
       "sizeHuman": "487.0 MB",
-      "createdDate": "2026-12-30T09:21:39.963612355Z",
-      "digest": "sha256:7a217fb9a4e91d77e4355d2a5cf0f35072ac5e1fd22eb6988a546abff59f04c5",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:7a217fb9a4e91d77e4355d2a5cf0f35072ac5e1fd22eb6988a546abff59f04c5",
+      "createdDate": "2027-01-01T09:23:27.121826235Z",
+      "digest": "sha256:41d4511e6944d9168c0628b3784db2d4e14757d57ce686ceedf79127bff44a43",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:41d4511e6944d9168c0628b3784db2d4e14757d57ce686ceedf79127bff44a43",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:21.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:7a217fb9a4e91d77e4355d2a5cf0f35072ac5e1fd22eb6988a546abff59f04c5"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:41d4511e6944d9168c0628b3784db2d4e14757d57ce686ceedf79127bff44a43"
     },
     {
       "rank": 6,
@@ -710,11 +710,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 556793856,
       "sizeHuman": "531.0 MB",
-      "createdDate": "2026-12-30T09:27:09.695555167Z",
-      "digest": "sha256:c766e5ec413657b324d03f854e29b9c807f2967b6ed69fa67cd5adf75fc5c74b",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:c766e5ec413657b324d03f854e29b9c807f2967b6ed69fa67cd5adf75fc5c74b",
+      "createdDate": "2027-01-01T09:27:39.516429479Z",
+      "digest": "sha256:cef99362021932fcf9fba38c1ab42fb6f4301317e47baa1cd0a3c662a8bb17a5",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:cef99362021932fcf9fba38c1ab42fb6f4301317e47baa1cd0a3c662a8bb17a5",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:25.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:c766e5ec413657b324d03f854e29b9c807f2967b6ed69fa67cd5adf75fc5c74b"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:cef99362021932fcf9fba38c1ab42fb6f4301317e47baa1cd0a3c662a8bb17a5"
     },
     {
       "rank": 1,
@@ -725,13 +725,13 @@
       "criticalVulnerabilities": 0,
       "highVulnerabilities": 0,
       "totalVulnerabilities": 104,
-      "sizeBytes": 478150656,
-      "sizeHuman": "456.0 MB",
-      "createdDate": "2026-12-30T09:26:33.391224703Z",
-      "digest": "sha256:694e6874b9efb2634c394f84a55aa3a5d8deb588db59c30d5ba04632424e9dfc",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:694e6874b9efb2634c394f84a55aa3a5d8deb588db59c30d5ba04632424e9dfc",
+      "sizeBytes": 479199232,
+      "sizeHuman": "457.0 MB",
+      "createdDate": "2027-01-01T09:28:27.84289995Z",
+      "digest": "sha256:b369ca15471946d227e80599ae30e0e19ce21619560d73ad4f55fc9dc8feca76",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:b369ca15471946d227e80599ae30e0e19ce21619560d73ad4f55fc9dc8feca76",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:17.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:694e6874b9efb2634c394f84a55aa3a5d8deb588db59c30d5ba04632424e9dfc"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:b369ca15471946d227e80599ae30e0e19ce21619560d73ad4f55fc9dc8feca76"
     },
     {
       "rank": 2,
@@ -744,11 +744,11 @@
       "totalVulnerabilities": 104,
       "sizeBytes": 507510784,
       "sizeHuman": "484.0 MB",
-      "createdDate": "2026-12-30T09:34:43.529325576Z",
-      "digest": "sha256:0fe5d70ccc573f09ab56426215533bf67661dd99dffab47d59158bc4d7397590",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:0fe5d70ccc573f09ab56426215533bf67661dd99dffab47d59158bc4d7397590",
+      "createdDate": "2027-01-01T09:29:05.208309451Z",
+      "digest": "sha256:3cf78473b30d1cbbca4e75fe7dc4bc1c685dc795409c285fad973401d1cc971a",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:3cf78473b30d1cbbca4e75fe7dc4bc1c685dc795409c285fad973401d1cc971a",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:21.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:0fe5d70ccc573f09ab56426215533bf67661dd99dffab47d59158bc4d7397590"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:3cf78473b30d1cbbca4e75fe7dc4bc1c685dc795409c285fad973401d1cc971a"
     },
     {
       "rank": 3,
@@ -761,11 +761,11 @@
       "totalVulnerabilities": 104,
       "sizeBytes": 553648128,
       "sizeHuman": "528.0 MB",
-      "createdDate": "2026-12-30T09:32:20.516742475Z",
-      "digest": "sha256:10e859984de12d904fff8a6885f0923dcdae4c42417b863ee93daa68f076340a",
-      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:10e859984de12d904fff8a6885f0923dcdae4c42417b863ee93daa68f076340a",
+      "createdDate": "2027-01-01T09:19:18.269434967Z",
+      "digest": "sha256:d35ff0bea40ab64765845f4172ef918ea7bc8b91de37578eefce37dc60e3af44",
+      "pinnedReference": "mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:d35ff0bea40ab64765845f4172ef918ea7bc8b91de37578eefce37dc60e3af44",
       "stableTag": "mcr.microsoft.com/openjdk/jdk:25.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:10e859984de12d904fff8a6885f0923dcdae4c42417b863ee93daa68f076340a"
+      "dockerfileFrom": "FROM mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:d35ff0bea40ab64765845f4172ef918ea7bc8b91de37578eefce37dc60e3af44"
     },
     {
       "rank": 1,
@@ -788,6 +788,66 @@
       "rank": 2,
       "language": "node",
       "baseOS": "Azure Linux",
+      "name": "mcr.microsoft.com/azurelinux/base/nodejs:24.24",
+      "version": "24.24.0",
+      "criticalVulnerabilities": 0,
+      "highVulnerabilities": 0,
+      "totalVulnerabilities": 0,
+      "sizeBytes": 209715200,
+      "sizeHuman": "200.0 MB",
+      "createdDate": "2026-12-31T17:53:40.716008808Z",
+      "digest": "sha256:e724efa5e4cbcd611994161713eb50fb5c7c3bf0e9e91ec3075ca7a0f951c66d",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/base/nodejs:24.24@sha256:e724efa5e4cbcd611994161713eb50fb5c7c3bf0e9e91ec3075ca7a0f951c66d",
+      "stableTag": "mcr.microsoft.com/azurelinux/base/nodejs:24.24",
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/base/nodejs:24.24@sha256:e724efa5e4cbcd611994161713eb50fb5c7c3bf0e9e91ec3075ca7a0f951c66d",
+      "alternateTags": [
+        ":24"
+      ]
+    },
+    {
+      "rank": 3,
+      "language": "node",
+      "baseOS": "Azure Linux",
+      "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.24-nonroot",
+      "version": "24.24.0",
+      "criticalVulnerabilities": 0,
+      "highVulnerabilities": 23,
+      "totalVulnerabilities": 42,
+      "sizeBytes": 166723584,
+      "sizeHuman": "159.0 MB",
+      "createdDate": "2026-12-31T18:01:16.688541562Z",
+      "digest": "sha256:ecb91e6679d5bfb463470cf0c0c4608ce596bba1ca4b27c7ccc6073e335167eb",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.24-nonroot@sha256:ecb91e6679d5bfb463470cf0c0c4608ce596bba1ca4b27c7ccc6073e335167eb",
+      "stableTag": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.24",
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.24-nonroot@sha256:ecb91e6679d5bfb463470cf0c0c4608ce596bba1ca4b27c7ccc6073e335167eb",
+      "alternateTags": [
+        ":24-nonroot"
+      ]
+    },
+    {
+      "rank": 4,
+      "language": "node",
+      "baseOS": "Azure Linux",
+      "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.24",
+      "version": "24.24.0",
+      "criticalVulnerabilities": 0,
+      "highVulnerabilities": 23,
+      "totalVulnerabilities": 42,
+      "sizeBytes": 166723584,
+      "sizeHuman": "159.0 MB",
+      "createdDate": "2026-12-31T17:56:37.930488797Z",
+      "digest": "sha256:65f7dd6a56bfaaa52cb25ff935c10d454d58f53aeb675053c5e3476d6448159d",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.24@sha256:65f7dd6a56bfaaa52cb25ff935c10d454d58f53aeb675053c5e3476d6448159d",
+      "stableTag": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.24",
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.24@sha256:65f7dd6a56bfaaa52cb25ff935c10d454d58f53aeb675053c5e3476d6448159d",
+      "alternateTags": [
+        ":24"
+      ]
+    },
+    {
+      "rank": 5,
+      "language": "node",
+      "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/catalog/nodejs:24-azl4",
       "version": "24.24.0",
       "criticalVulnerabilities": 0,
@@ -802,7 +862,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/catalog/nodejs:24-azl4@sha256:5e8d3420a433e03b6a1a1042141e1cc4d86b1a55cf92bf983ef7abcb81b0af66"
     },
     {
-      "rank": 3,
+      "rank": 6,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/base/nodejs:24.23",
@@ -816,13 +876,10 @@
       "digest": "sha256:71e1e7195cc8811513b5a82f8baea5af24f29ca8bfe7af4b1b8e9e4b96930a93",
       "pinnedReference": "mcr.microsoft.com/azurelinux/base/nodejs:24.23@sha256:71e1e7195cc8811513b5a82f8baea5af24f29ca8bfe7af4b1b8e9e4b96930a93",
       "stableTag": "mcr.microsoft.com/azurelinux/base/nodejs:24.23",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/base/nodejs:24.23@sha256:71e1e7195cc8811513b5a82f8baea5af24f29ca8bfe7af4b1b8e9e4b96930a93",
-      "alternateTags": [
-        ":24"
-      ]
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/base/nodejs:24.23@sha256:71e1e7195cc8811513b5a82f8baea5af24f29ca8bfe7af4b1b8e9e4b96930a93"
     },
     {
-      "rank": 4,
+      "rank": 7,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/base/nodejs:24.22",
@@ -839,7 +896,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/base/nodejs:24.22@sha256:2a3f16227988c4ac3900224e04189fde22abdd79acaa2ee7e1616775068dbba0"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.23-nonroot",
@@ -853,13 +910,10 @@
       "digest": "sha256:58c5e47c02d4a1280df86d5e9e04c29c29be4292e49d464969389d452fdb3e3f",
       "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.23-nonroot@sha256:58c5e47c02d4a1280df86d5e9e04c29c29be4292e49d464969389d452fdb3e3f",
       "stableTag": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.23",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.23-nonroot@sha256:58c5e47c02d4a1280df86d5e9e04c29c29be4292e49d464969389d452fdb3e3f",
-      "alternateTags": [
-        ":24-nonroot"
-      ]
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.23-nonroot@sha256:58c5e47c02d4a1280df86d5e9e04c29c29be4292e49d464969389d452fdb3e3f"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.23",
@@ -873,13 +927,10 @@
       "digest": "sha256:ba8d6f2b62e8f3d44cef4ed1236fb1e1930589d6182efa896edab95684d1c3d5",
       "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.23@sha256:ba8d6f2b62e8f3d44cef4ed1236fb1e1930589d6182efa896edab95684d1c3d5",
       "stableTag": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.23",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.23@sha256:ba8d6f2b62e8f3d44cef4ed1236fb1e1930589d6182efa896edab95684d1c3d5",
-      "alternateTags": [
-        ":24"
-      ]
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.23@sha256:ba8d6f2b62e8f3d44cef4ed1236fb1e1930589d6182efa896edab95684d1c3d5"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.22-nonroot",
@@ -896,7 +947,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.22-nonroot@sha256:98e7f032f4eb6b2897f70d5caa41c3456840c002a072281f769fbd021c938f2c"
     },
     {
-      "rank": 8,
+      "rank": 11,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.22",
@@ -913,7 +964,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.22@sha256:3912e9e8878d900d97a3a6e0b8c3a4c251ad9f940a369eab5e50ac3aa07ebf98"
     },
     {
-      "rank": 9,
+      "rank": 12,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.21-nonroot",
@@ -930,7 +981,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.21-nonroot@sha256:c1f9ccc08d03674c7644bd395e82584e0d16ce65bbb15a26eae4ea02239eec57"
     },
     {
-      "rank": 10,
+      "rank": 13,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.21",
@@ -947,7 +998,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.21@sha256:802db036c3a84ddd010267727c85b582b61a378fe538368de6c611506b7475ec"
     },
     {
-      "rank": 11,
+      "rank": 14,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.20-nonroot",
@@ -964,7 +1015,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.20-nonroot@sha256:6538b9fc85501e2de5f68037b15eb7d08a7fe6220c1667861c79874238a5f9db"
     },
     {
-      "rank": 12,
+      "rank": 15,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.20",
@@ -981,7 +1032,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.20@sha256:ca19b8b60f6af9efeb5d884a824aa2925b45723919884a45c164615d6330ac6a"
     },
     {
-      "rank": 13,
+      "rank": 16,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.18-nonroot",
@@ -998,7 +1049,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.18-nonroot@sha256:ef2fa2bfcdcd1d77255c424a928b5ff7fa324685cdea351105621b48c692dc15"
     },
     {
-      "rank": 14,
+      "rank": 17,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.18",
@@ -1015,7 +1066,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.18@sha256:b74f98dd614ea4ced30ebea9ce267ae80083ed99da090806ba9285294e4e9721"
     },
     {
-      "rank": 15,
+      "rank": 18,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.13-nonroot",
@@ -1032,7 +1083,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.13-nonroot@sha256:e25fe7994e0a31cf3d6523d8b53a651f7390cfafd83cfe1e8706bc80f6988d34"
     },
     {
-      "rank": 16,
+      "rank": 19,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.13",
@@ -1049,7 +1100,7 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.13@sha256:9602d686404823a802b0a858f5b65793ae2d6bd8900bcd64bb423d71f7897501"
     },
     {
-      "rank": 17,
+      "rank": 20,
       "language": "node",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/base/nodejs:24.13",
@@ -1066,58 +1117,47 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/base/nodejs:24.13@sha256:2d1ed7ab9e4b143703eefbbc1ce5d03bd4475da0a335f157e51b313a1948414f"
     },
     {
-      "rank": 18,
-      "language": "node",
-      "baseOS": "Azure Linux",
-      "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.17-nonroot",
-      "version": "24.17.0",
-      "criticalVulnerabilities": 5,
-      "highVulnerabilities": 95,
-      "totalVulnerabilities": 331,
-      "sizeBytes": 163577856,
-      "sizeHuman": "156.0 MB",
-      "createdDate": "2026-07-22T05:54:20.060988366Z",
-      "digest": "sha256:82b0b67e71ecc975ccae4250aab389c7ca58e2ce2531579b56833faaa9bd2b15",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.17-nonroot@sha256:82b0b67e71ecc975ccae4250aab389c7ca58e2ce2531579b56833faaa9bd2b15",
-      "stableTag": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.17",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.17-nonroot@sha256:82b0b67e71ecc975ccae4250aab389c7ca58e2ce2531579b56833faaa9bd2b15"
-    },
-    {
-      "rank": 19,
-      "language": "node",
-      "baseOS": "Azure Linux",
-      "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.17",
-      "version": "24.17.0",
-      "criticalVulnerabilities": 5,
-      "highVulnerabilities": 95,
-      "totalVulnerabilities": 331,
-      "sizeBytes": 163577856,
-      "sizeHuman": "156.0 MB",
-      "createdDate": "2026-07-22T05:51:24.673213795Z",
-      "digest": "sha256:2ef223579c32d5f4fd065961d15c7220c3b0ea9fed50afd77061d58ab243a738",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.17@sha256:2ef223579c32d5f4fd065961d15c7220c3b0ea9fed50afd77061d58ab243a738",
-      "stableTag": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.17",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.17@sha256:2ef223579c32d5f4fd065961d15c7220c3b0ea9fed50afd77061d58ab243a738"
-    },
-    {
-      "rank": 20,
-      "language": "node",
-      "baseOS": "Azure Linux",
-      "name": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.14-nonroot",
-      "version": "24.14.1",
-      "criticalVulnerabilities": 5,
-      "highVulnerabilities": 122,
-      "totalVulnerabilities": 398,
-      "sizeBytes": 160432128,
-      "sizeHuman": "153.0 MB",
-      "createdDate": "2026-06-19T09:17:56.114847114Z",
-      "digest": "sha256:786da51aaf5c3056e0bf1ad4a7a1c44591bead144bc29198d7248190af5359fb",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.14-nonroot@sha256:786da51aaf5c3056e0bf1ad4a7a1c44591bead144bc29198d7248190af5359fb",
-      "stableTag": "mcr.microsoft.com/azurelinux/distroless/nodejs:24.14",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/nodejs:24.14-nonroot@sha256:786da51aaf5c3056e0bf1ad4a7a1c44591bead144bc29198d7248190af5359fb"
-    },
-    {
       "rank": 1,
+      "language": "python",
+      "baseOS": "Azure Linux",
+      "name": "mcr.microsoft.com/azurelinux/distroless/python:3.12-nonroot",
+      "version": "3.12.16",
+      "criticalVulnerabilities": 0,
+      "highVulnerabilities": 0,
+      "totalVulnerabilities": 0,
+      "sizeBytes": 88080384,
+      "sizeHuman": "84.0 MB",
+      "createdDate": "2026-12-31T18:09:49.581297757Z",
+      "digest": "sha256:2008a605b3734b375be1d0a01a4444416c124465fea8adf716c8f5e0bb70cde0",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/python:3.12-nonroot@sha256:2008a605b3734b375be1d0a01a4444416c124465fea8adf716c8f5e0bb70cde0",
+      "stableTag": "mcr.microsoft.com/azurelinux/distroless/python:3.12",
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/python:3.12-nonroot@sha256:2008a605b3734b375be1d0a01a4444416c124465fea8adf716c8f5e0bb70cde0",
+      "alternateTags": [
+        ":3-nonroot"
+      ]
+    },
+    {
+      "rank": 2,
+      "language": "python",
+      "baseOS": "Azure Linux",
+      "name": "mcr.microsoft.com/azurelinux/distroless/python:3.12",
+      "version": "3.12.16",
+      "criticalVulnerabilities": 0,
+      "highVulnerabilities": 0,
+      "totalVulnerabilities": 0,
+      "sizeBytes": 88080384,
+      "sizeHuman": "84.0 MB",
+      "createdDate": "2026-12-31T18:05:23.981042447Z",
+      "digest": "sha256:907c0e3f06e5d8111fc3fd482ff24d604f1bcc34ef6f86bfa268ca43dcce5ae7",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/python:3.12@sha256:907c0e3f06e5d8111fc3fd482ff24d604f1bcc34ef6f86bfa268ca43dcce5ae7",
+      "stableTag": "mcr.microsoft.com/azurelinux/distroless/python:3.12",
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/python:3.12@sha256:907c0e3f06e5d8111fc3fd482ff24d604f1bcc34ef6f86bfa268ca43dcce5ae7",
+      "alternateTags": [
+        ":3"
+      ]
+    },
+    {
+      "rank": 3,
       "language": "python",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/catalog/python:3.14-azl4",
@@ -1134,61 +1174,21 @@
       "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/catalog/python:3.14-azl4@sha256:d2026765486d29c33a66a684ada6c959760825636519cb63cfdfa3eee598a7a9"
     },
     {
-      "rank": 2,
-      "language": "python",
-      "baseOS": "Azure Linux",
-      "name": "mcr.microsoft.com/azurelinux/distroless/python:3.12-nonroot",
-      "version": "3.12.16",
-      "criticalVulnerabilities": 0,
-      "highVulnerabilities": 8,
-      "totalVulnerabilities": 14,
-      "sizeBytes": 88080384,
-      "sizeHuman": "84.0 MB",
-      "createdDate": "2026-12-07T17:34:10.181364417Z",
-      "digest": "sha256:7effeb4fce7c7d0073974f03b6e3262c1eca74998089c0eacd5f71a10efe6778",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/python:3.12-nonroot@sha256:7effeb4fce7c7d0073974f03b6e3262c1eca74998089c0eacd5f71a10efe6778",
-      "stableTag": "mcr.microsoft.com/azurelinux/distroless/python:3.12",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/python:3.12-nonroot@sha256:7effeb4fce7c7d0073974f03b6e3262c1eca74998089c0eacd5f71a10efe6778",
-      "alternateTags": [
-        ":3-nonroot"
-      ]
-    },
-    {
-      "rank": 3,
-      "language": "python",
-      "baseOS": "Azure Linux",
-      "name": "mcr.microsoft.com/azurelinux/distroless/python:3.12",
-      "version": "3.12.16",
-      "criticalVulnerabilities": 0,
-      "highVulnerabilities": 8,
-      "totalVulnerabilities": 14,
-      "sizeBytes": 88080384,
-      "sizeHuman": "84.0 MB",
-      "createdDate": "2026-12-07T17:28:58.048472932Z",
-      "digest": "sha256:013fde72e8189adae8ac62c70df9eda754ff4c6ee7923b98e5089f925760377e",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/python:3.12@sha256:013fde72e8189adae8ac62c70df9eda754ff4c6ee7923b98e5089f925760377e",
-      "stableTag": "mcr.microsoft.com/azurelinux/distroless/python:3.12",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/python:3.12@sha256:013fde72e8189adae8ac62c70df9eda754ff4c6ee7923b98e5089f925760377e",
-      "alternateTags": [
-        ":3"
-      ]
-    },
-    {
       "rank": 4,
       "language": "python",
       "baseOS": "Azure Linux",
       "name": "mcr.microsoft.com/azurelinux/base/python:3.12",
       "version": "3.12.16",
       "criticalVulnerabilities": 0,
-      "highVulnerabilities": 13,
-      "totalVulnerabilities": 28,
+      "highVulnerabilities": 0,
+      "totalVulnerabilities": 0,
       "sizeBytes": 146800640,
       "sizeHuman": "140.0 MB",
-      "createdDate": "2026-12-07T17:25:46.444690956Z",
-      "digest": "sha256:1c2474330800aa8e2d29a823d4efbf55100360284a5823dd5fd74a14c10d6c37",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/base/python:3.12@sha256:1c2474330800aa8e2d29a823d4efbf55100360284a5823dd5fd74a14c10d6c37",
+      "createdDate": "2026-12-31T18:02:36.461495419Z",
+      "digest": "sha256:a0d4f9554a7167f8690dfdb1da021eaa209b5a0c57b4600afec3dddead5b06b5",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/base/python:3.12@sha256:a0d4f9554a7167f8690dfdb1da021eaa209b5a0c57b4600afec3dddead5b06b5",
       "stableTag": "mcr.microsoft.com/azurelinux/base/python:3.12",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/base/python:3.12@sha256:1c2474330800aa8e2d29a823d4efbf55100360284a5823dd5fd74a14c10d6c37",
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/base/python:3.12@sha256:a0d4f9554a7167f8690dfdb1da021eaa209b5a0c57b4600afec3dddead5b06b5",
       "alternateTags": [
         ":3"
       ]
@@ -1200,15 +1200,15 @@
       "name": "mcr.microsoft.com/azurelinux/base/rust:1",
       "version": "1.98.1",
       "criticalVulnerabilities": 0,
-      "highVulnerabilities": 53,
-      "totalVulnerabilities": 108,
+      "highVulnerabilities": 0,
+      "totalVulnerabilities": 0,
       "sizeBytes": 1868310773,
       "sizeHuman": "1.74 GB",
-      "createdDate": "2026-12-18T21:07:09.290043217Z",
-      "digest": "sha256:1c3a270fa26f1edfc358a35fdb2bdb52a56ced497ac9355a77e57cb79f34d08b",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/base/rust:1@sha256:1c3a270fa26f1edfc358a35fdb2bdb52a56ced497ac9355a77e57cb79f34d08b",
+      "createdDate": "2026-12-31T17:45:42.873082281Z",
+      "digest": "sha256:5b67350dac12b9ebae05087ab5ae2135c1edee65fe2280b3eb6c35d0e7a387d4",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/base/rust:1@sha256:5b67350dac12b9ebae05087ab5ae2135c1edee65fe2280b3eb6c35d0e7a387d4",
       "stableTag": "mcr.microsoft.com/azurelinux/base/rust:1.98",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/base/rust:1@sha256:1c3a270fa26f1edfc358a35fdb2bdb52a56ced497ac9355a77e57cb79f34d08b"
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/base/rust:1@sha256:5b67350dac12b9ebae05087ab5ae2135c1edee65fe2280b3eb6c35d0e7a387d4"
     },
     {
       "rank": 1,
@@ -1272,11 +1272,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 14784921,
       "sizeHuman": "14.1 MB",
-      "createdDate": "2026-12-07T16:33:55.482509636Z",
-      "digest": "sha256:ea12e467dac59a1876be921efe1e5474183be0f402a289aa3fb85b4345700217",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/busybox:1.36@sha256:ea12e467dac59a1876be921efe1e5474183be0f402a289aa3fb85b4345700217",
+      "createdDate": "2026-12-31T17:43:39.271179629Z",
+      "digest": "sha256:0916cc1d4743774db279846cf509c9f7ef96d6d531fd7371076a9bc5a213de5a",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/busybox:1.36@sha256:0916cc1d4743774db279846cf509c9f7ef96d6d531fd7371076a9bc5a213de5a",
       "stableTag": "mcr.microsoft.com/azurelinux/busybox:1.36",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/busybox:1.36@sha256:ea12e467dac59a1876be921efe1e5474183be0f402a289aa3fb85b4345700217"
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/busybox:1.36@sha256:0916cc1d4743774db279846cf509c9f7ef96d6d531fd7371076a9bc5a213de5a"
     },
     {
       "rank": 5,
@@ -1323,11 +1323,11 @@
       "totalVulnerabilities": 0,
       "sizeBytes": 35966156,
       "sizeHuman": "34.3 MB",
-      "createdDate": "2026-12-07T15:37:12.297626034Z",
-      "digest": "sha256:785a3d183fc52f45827cd2fcccdb629362a3df9126f45db637942e59130fef7b",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/base:3.0@sha256:785a3d183fc52f45827cd2fcccdb629362a3df9126f45db637942e59130fef7b",
+      "createdDate": "2026-12-31T16:50:16.333647153Z",
+      "digest": "sha256:9b564c1d240969ed3a4ab7571a5af7d3cad05968de1bbc8042b24613eb0527ce",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/distroless/base:3.0@sha256:9b564c1d240969ed3a4ab7571a5af7d3cad05968de1bbc8042b24613eb0527ce",
       "stableTag": "mcr.microsoft.com/azurelinux/distroless/base:3.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/base:3.0@sha256:785a3d183fc52f45827cd2fcccdb629362a3df9126f45db637942e59130fef7b"
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/distroless/base:3.0@sha256:9b564c1d240969ed3a4ab7571a5af7d3cad05968de1bbc8042b24613eb0527ce"
     },
     {
       "rank": 8,
@@ -1370,15 +1370,15 @@
       "name": "mcr.microsoft.com/azurelinux/base/core:3.0",
       "version": "3.0",
       "criticalVulnerabilities": 0,
-      "highVulnerabilities": 13,
-      "totalVulnerabilities": 28,
+      "highVulnerabilities": 0,
+      "totalVulnerabilities": 0,
       "sizeBytes": 80635494,
       "sizeHuman": "76.9 MB",
-      "createdDate": "2026-12-07T15:37:02.478598824Z",
-      "digest": "sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
-      "pinnedReference": "mcr.microsoft.com/azurelinux/base/core:3.0@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9",
+      "createdDate": "2026-12-31T16:50:07.810057455Z",
+      "digest": "sha256:5004ab67cc14ef99c4689e2e96022e79703b485ea1b331ce767b6d400cbd8250",
+      "pinnedReference": "mcr.microsoft.com/azurelinux/base/core:3.0@sha256:5004ab67cc14ef99c4689e2e96022e79703b485ea1b331ce767b6d400cbd8250",
       "stableTag": "mcr.microsoft.com/azurelinux/base/core:3.0",
-      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/base/core:3.0@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9"
+      "dockerfileFrom": "FROM mcr.microsoft.com/azurelinux/base/core:3.0@sha256:5004ab67cc14ef99c4689e2e96022e79703b485ea1b331ce767b6d400cbd8250"
     },
     {
       "rank": 1,

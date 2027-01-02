@@ -1,6 +1,6 @@
 # Daily Recommended Images by Language
 
-_Generated: 2027-01-01T02:21:28Z. Criteria: lowest critical → high → total vulnerabilities → size. Top 10 per language per base OS._
+_Generated: 2027-01-02T02:18:05Z. Criteria: lowest critical → high → total vulnerabilities → size. Top 10 per language per base OS._
 
 **Note:** A count of 0 means Trivy reported no vulnerabilities, not that the image has none. If Trivy has no advisories for the OS version or can't identify installed OS packages, counts may be too low and affect rankings.
 
@@ -120,11 +120,11 @@ This report includes analysis from **57 configured sources** across 12 groups (s
 | 3 | `mcr.microsoft.com/dotnet/aspnet:10.0-azurelinux3.0-distroless` | 10.0.16 | - | 0 | 0 | 0 | 140.0 MB | 2026-12-09 | `sha256:7a37efa64ad2` | `mcr.microsoft.com/dotnet/aspnet:10.0-azurelinux3.0-distroless@sha256:7a37efa64ad2b50be3f8813042f02a880cd30f63e0c0489df7956f13654fe429` |
 | 4 | `mcr.microsoft.com/dotnet/aspnet:10.0-azurelinux4.0-distroless` | 10.0.16 | - | 0 | 0 | 0 | 147.0 MB | 2026-12-31 | `sha256:61716cd45937` | `mcr.microsoft.com/dotnet/aspnet:10.0-azurelinux4.0-distroless@sha256:61716cd45937fa36f39a5206b9059f71600be47adab8642a754d79dd1ed8fdcf` |
 | 5 | `mcr.microsoft.com/dotnet/sdk:10.0-azurelinux4.0` | 10.0.405 | - | 0 | 1 | 1 | 943.0 MB | 2026-12-31 | `sha256:b99ab724520e` | `mcr.microsoft.com/dotnet/sdk:10.0-azurelinux4.0@sha256:b99ab724520ec02ad8179320e1c734a621fbb44e6cfe22b332daa8c6681ec492` |
-| 6 | `mcr.microsoft.com/dotnet/runtime:8.0-azurelinux3.0-distroless` | 8.0.34 | - | 0 | 6 | 22 | 102.0 MB | 2026-11-10 | `sha256:c67eb11d6d5a` | `mcr.microsoft.com/dotnet/runtime:8.0-azurelinux3.0-distroless@sha256:c67eb11d6d5a6275561190f3e842d5f1172212ba52e32181eb379ec8ef3000fe` |
-| 7 | `mcr.microsoft.com/dotnet/runtime:9.0-azurelinux3.0-distroless` | 9.0.23 | - | 0 | 6 | 22 | 108.0 MB | 2026-11-10 | `sha256:b48c851f943e` | `mcr.microsoft.com/dotnet/runtime:9.0-azurelinux3.0-distroless@sha256:b48c851f943e086425c2a16c79553337f678eede0634ccf5ce597b3db0ab4fa0` |
-| 8 | `mcr.microsoft.com/dotnet/aspnet:8.0-azurelinux3.0-distroless` | 8.0.34 | - | 0 | 6 | 22 | 127.0 MB | 2026-11-10 | `sha256:9cc006d455a5` | `mcr.microsoft.com/dotnet/aspnet:8.0-azurelinux3.0-distroless@sha256:9cc006d455a547ce9f45370f482454e78cdd2940ea31e89fd79ca9f0a87e15b6` |
-| 9 | `mcr.microsoft.com/dotnet/aspnet:9.0-azurelinux3.0-distroless` | 9.0.23 | - | 0 | 6 | 22 | 133.0 MB | 2026-11-10 | `sha256:55738825e188` | `mcr.microsoft.com/dotnet/aspnet:9.0-azurelinux3.0-distroless@sha256:55738825e1888742f8b214b32a2cbc4d94d849aa57f0bf15c31974bdab0e1cc3` |
-| 10 | `mcr.microsoft.com/dotnet/sdk:10.0-azurelinux3.0` | 10.0.405 | - | 0 | 53 | 110 | 957.0 MB | 2026-12-09 | `sha256:aa3133453686` | `mcr.microsoft.com/dotnet/sdk:10.0-azurelinux3.0@sha256:aa3133453686c0b46e594991b9ab14316a411273f00ae8ff9025f1a1f6c1d611` |
+| 6 | `mcr.microsoft.com/dotnet/sdk:10.0-azurelinux3.0` | 10.0.405 | - | 0 | 1 | 1 | 957.0 MB | 2027-01-01 | `sha256:84b58ab4453c` | `mcr.microsoft.com/dotnet/sdk:10.0-azurelinux3.0@sha256:84b58ab4453c6902675bb8720892862e14bfb3766116ca062ae7e5c072f9e779` |
+| 7 | `mcr.microsoft.com/dotnet/runtime:8.0-azurelinux3.0-distroless` | 8.0.34 | - | 0 | 6 | 22 | 102.0 MB | 2026-11-10 | `sha256:c67eb11d6d5a` | `mcr.microsoft.com/dotnet/runtime:8.0-azurelinux3.0-distroless@sha256:c67eb11d6d5a6275561190f3e842d5f1172212ba52e32181eb379ec8ef3000fe` |
+| 8 | `mcr.microsoft.com/dotnet/runtime:9.0-azurelinux3.0-distroless` | 9.0.23 | - | 0 | 6 | 22 | 108.0 MB | 2026-11-10 | `sha256:b48c851f943e` | `mcr.microsoft.com/dotnet/runtime:9.0-azurelinux3.0-distroless@sha256:b48c851f943e086425c2a16c79553337f678eede0634ccf5ce597b3db0ab4fa0` |
+| 9 | `mcr.microsoft.com/dotnet/aspnet:8.0-azurelinux3.0-distroless` | 8.0.34 | - | 0 | 6 | 22 | 127.0 MB | 2026-11-10 | `sha256:9cc006d455a5` | `mcr.microsoft.com/dotnet/aspnet:8.0-azurelinux3.0-distroless@sha256:9cc006d455a547ce9f45370f482454e78cdd2940ea31e89fd79ca9f0a87e15b6` |
+| 10 | `mcr.microsoft.com/dotnet/aspnet:9.0-azurelinux3.0-distroless` | 9.0.23 | - | 0 | 6 | 22 | 133.0 MB | 2026-11-10 | `sha256:55738825e188` | `mcr.microsoft.com/dotnet/aspnet:9.0-azurelinux3.0-distroless@sha256:55738825e1888742f8b214b32a2cbc4d94d849aa57f0bf15c31974bdab0e1cc3` |
 
 ### Debian
 
@@ -162,50 +162,50 @@ This report includes analysis from **57 configured sources** across 12 groups (s
 
 | Rank | Image | Version | Also Tagged As | Crit | High | Total | Size | Created | Digest | Pinned Reference |
 |------|-------|---------|----------------|------|------|-------|------|---------|--------|------------------|
-| 1 | `mcr.microsoft.com/openjdk/jdk:11-distroless` | 11.0.33.1 | - | 0 | 0 | 0 | 324.0 MB | 2026-12-30 | `sha256:29c0c256d3d8` | `mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:29c0c256d3d8cd7019a850f7bc5d190fbf49ab106cc90a6fd8e111dab75d2814` |
-| 2 | `mcr.microsoft.com/openjdk/jdk:17-distroless` | 17.0.21.1 | - | 0 | 0 | 0 | 327.0 MB | 2026-12-30 | `sha256:a76597b62df3` | `mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:a76597b62df314c3b7fa8ed7ff3614133edc5784116fd1e05a971fbfa5a2162a` |
-| 3 | `mcr.microsoft.com/openjdk/jdk:21-distroless` | 21.0.13.1 | - | 0 | 0 | 0 | 355.0 MB | 2026-12-30 | `sha256:c0a85d1f2204` | `mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:c0a85d1f22043f3a52e509349743c2089f6fbe1ff2f6265b93aee19000870bc7` |
-| 4 | `mcr.microsoft.com/openjdk/jdk:25-distroless` | 25.0.5.1 | - | 0 | 0 | 0 | 400.0 MB | 2026-12-30 | `sha256:1cbd02ea64a9` | `mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:1cbd02ea64a9330c9076a4d9dfc062060ed81dae2b28cf7ab329387d439be915` |
-| 5 | `mcr.microsoft.com/openjdk/jdk:21-azurelinux` | 21.0.13.1 | - | 0 | 0 | 0 | 487.0 MB | 2026-12-30 | `sha256:7a217fb9a4e9` | `mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:7a217fb9a4e91d77e4355d2a5cf0f35072ac5e1fd22eb6988a546abff59f04c5` |
-| 6 | `mcr.microsoft.com/openjdk/jdk:25-azurelinux` | 25.0.5.1 | - | 0 | 0 | 0 | 531.0 MB | 2026-12-30 | `sha256:c766e5ec4136` | `mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:c766e5ec413657b324d03f854e29b9c807f2967b6ed69fa67cd5adf75fc5c74b` |
+| 1 | `mcr.microsoft.com/openjdk/jdk:11-distroless` | 11.0.33.1 | - | 0 | 0 | 0 | 324.0 MB | 2027-01-01 | `sha256:ddf27fe67bef` | `mcr.microsoft.com/openjdk/jdk:11-distroless@sha256:ddf27fe67bef45af95067644199324b5aedb38ec754e552ffd1f2241a546d87d` |
+| 2 | `mcr.microsoft.com/openjdk/jdk:17-distroless` | 17.0.21.1 | - | 0 | 0 | 0 | 327.0 MB | 2027-01-01 | `sha256:2d65bb2cfaf6` | `mcr.microsoft.com/openjdk/jdk:17-distroless@sha256:2d65bb2cfaf6aac4a0bbf318deeb9eca21ed6bf502219642f225b0f4300fb940` |
+| 3 | `mcr.microsoft.com/openjdk/jdk:21-distroless` | 21.0.13.1 | - | 0 | 0 | 0 | 355.0 MB | 2027-01-01 | `sha256:f8a2628ead2c` | `mcr.microsoft.com/openjdk/jdk:21-distroless@sha256:f8a2628ead2c07b4f664dde5b28d6f6a1b99da39bfbb8f29fbb97d458753acb0` |
+| 4 | `mcr.microsoft.com/openjdk/jdk:25-distroless` | 25.0.5.1 | - | 0 | 0 | 0 | 400.0 MB | 2027-01-01 | `sha256:641fa6acfe83` | `mcr.microsoft.com/openjdk/jdk:25-distroless@sha256:641fa6acfe837ae95cbca43e40079abb66cd3d4cae0738bc7130bd8d8ecbecfb` |
+| 5 | `mcr.microsoft.com/openjdk/jdk:21-azurelinux` | 21.0.13.1 | - | 0 | 0 | 0 | 487.0 MB | 2027-01-01 | `sha256:41d4511e6944` | `mcr.microsoft.com/openjdk/jdk:21-azurelinux@sha256:41d4511e6944d9168c0628b3784db2d4e14757d57ce686ceedf79127bff44a43` |
+| 6 | `mcr.microsoft.com/openjdk/jdk:25-azurelinux` | 25.0.5.1 | - | 0 | 0 | 0 | 531.0 MB | 2027-01-01 | `sha256:cef993620219` | `mcr.microsoft.com/openjdk/jdk:25-azurelinux@sha256:cef99362021932fcf9fba38c1ab42fb6f4301317e47baa1cd0a3c662a8bb17a5` |
 
 ### Ubuntu
 
 | Rank | Image | Version | Also Tagged As | Crit | High | Total | Size | Created | Digest | Pinned Reference |
 |------|-------|---------|----------------|------|------|-------|------|---------|--------|------------------|
-| 1 | `mcr.microsoft.com/openjdk/jdk:17-ubuntu` | 17.0.21.1 | - | 0 | 0 | 104 | 456.0 MB | 2026-12-30 | `sha256:694e6874b9ef` | `mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:694e6874b9efb2634c394f84a55aa3a5d8deb588db59c30d5ba04632424e9dfc` |
-| 2 | `mcr.microsoft.com/openjdk/jdk:21-ubuntu` | 21.0.13.1 | - | 0 | 0 | 104 | 484.0 MB | 2026-12-30 | `sha256:0fe5d70ccc57` | `mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:0fe5d70ccc573f09ab56426215533bf67661dd99dffab47d59158bc4d7397590` |
-| 3 | `mcr.microsoft.com/openjdk/jdk:25-ubuntu` | 25.0.5.1 | - | 0 | 0 | 104 | 528.0 MB | 2026-12-30 | `sha256:10e859984de1` | `mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:10e859984de12d904fff8a6885f0923dcdae4c42417b863ee93daa68f076340a` |
+| 1 | `mcr.microsoft.com/openjdk/jdk:17-ubuntu` | 17.0.21.1 | - | 0 | 0 | 104 | 457.0 MB | 2027-01-01 | `sha256:b369ca154719` | `mcr.microsoft.com/openjdk/jdk:17-ubuntu@sha256:b369ca15471946d227e80599ae30e0e19ce21619560d73ad4f55fc9dc8feca76` |
+| 2 | `mcr.microsoft.com/openjdk/jdk:21-ubuntu` | 21.0.13.1 | - | 0 | 0 | 104 | 484.0 MB | 2027-01-01 | `sha256:3cf78473b30d` | `mcr.microsoft.com/openjdk/jdk:21-ubuntu@sha256:3cf78473b30d1cbbca4e75fe7dc4bc1c685dc795409c285fad973401d1cc971a` |
+| 3 | `mcr.microsoft.com/openjdk/jdk:25-ubuntu` | 25.0.5.1 | - | 0 | 0 | 104 | 528.0 MB | 2027-01-01 | `sha256:d35ff0bea40a` | `mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:d35ff0bea40ab64765845f4172ef918ea7bc8b91de37578eefce37dc60e3af44` |
 
 ## Node
 
 | Rank | Image | Version | Also Tagged As | Crit | High | Total | Size | Created | Digest | Pinned Reference |
 |------|-------|---------|----------------|------|------|-------|------|---------|--------|------------------|
 | 1 | `mcr.microsoft.com/azurelinux/catalog/nodejs:22-azl4` | 22.22.2 | - | 0 | 0 | 0 | 127.0 MB | 2026-11-17 | `sha256:45977310b6f3` | `mcr.microsoft.com/azurelinux/catalog/nodejs:22-azl4@sha256:45977310b6f303dfee560a7b18eebc4e937c5f34f40dee11b7fe684728f0a3ec` |
-| 2 | `mcr.microsoft.com/azurelinux/catalog/nodejs:24-azl4` | 24.24.0 | - | 0 | 23 | 42 | 182.0 MB | 2026-12-30 | `sha256:5e8d3420a433` | `mcr.microsoft.com/azurelinux/catalog/nodejs:24-azl4@sha256:5e8d3420a433e03b6a1a1042141e1cc4d86b1a55cf92bf983ef7abcb81b0af66` |
-| 3 | `mcr.microsoft.com/azurelinux/base/nodejs:24.23` | 24.23.0 | :24 | 0 | 28 | 103 | 200.0 MB | 2026-12-07 | `sha256:71e1e7195cc8` | `mcr.microsoft.com/azurelinux/base/nodejs:24.23@sha256:71e1e7195cc8811513b5a82f8baea5af24f29ca8bfe7af4b1b8e9e4b96930a93` |
-| 4 | `mcr.microsoft.com/azurelinux/base/nodejs:24.22` | 24.22.3 | - | 0 | 34 | 121 | 200.0 MB | 2026-12-01 | `sha256:2a3f16227988` | `mcr.microsoft.com/azurelinux/base/nodejs:24.22@sha256:2a3f16227988c4ac3900224e04189fde22abdd79acaa2ee7e1616775068dbba0` |
-| 5 | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.23-nonroot` | 24.23.0 | :24-nonroot | 0 | 44 | 123 | 159.0 MB | 2026-12-07 | `sha256:58c5e47c02d4` | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.23-nonroot@sha256:58c5e47c02d4a1280df86d5e9e04c29c29be4292e49d464969389d452fdb3e3f` |
-| 6 | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.23` | 24.23.0 | :24 | 0 | 44 | 123 | 159.0 MB | 2026-12-07 | `sha256:ba8d6f2b62e8` | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.23@sha256:ba8d6f2b62e8f3d44cef4ed1236fb1e1930589d6182efa896edab95684d1c3d5` |
-| 7 | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.22-nonroot` | 24.22.3 | - | 0 | 55 | 154 | 159.0 MB | 2026-12-01 | `sha256:98e7f032f4eb` | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.22-nonroot@sha256:98e7f032f4eb6b2897f70d5caa41c3456840c002a072281f769fbd021c938f2c` |
-| 8 | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.22` | 24.22.3 | - | 0 | 55 | 154 | 159.0 MB | 2026-12-01 | `sha256:3912e9e8878d` | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.22@sha256:3912e9e8878d900d97a3a6e0b8c3a4c251ad9f940a369eab5e50ac3aa07ebf98` |
-| 9 | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.21-nonroot` | 24.21.0 | - | 4 | 73 | 226 | 158.0 MB | 2026-10-16 | `sha256:c1f9ccc08d03` | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.21-nonroot@sha256:c1f9ccc08d03674c7644bd395e82584e0d16ce65bbb15a26eae4ea02239eec57` |
-| 10 | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.21` | 24.21.0 | - | 4 | 73 | 226 | 158.0 MB | 2026-10-16 | `sha256:802db036c3a8` | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.21@sha256:802db036c3a84ddd010267727c85b582b61a378fe538368de6c611506b7475ec` |
+| 2 | `mcr.microsoft.com/azurelinux/base/nodejs:24.24` | 24.24.0 | :24 | 0 | 0 | 0 | 200.0 MB | 2026-12-31 | `sha256:e724efa5e4cb` | `mcr.microsoft.com/azurelinux/base/nodejs:24.24@sha256:e724efa5e4cbcd611994161713eb50fb5c7c3bf0e9e91ec3075ca7a0f951c66d` |
+| 3 | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.24-nonroot` | 24.24.0 | :24-nonroot | 0 | 23 | 42 | 159.0 MB | 2026-12-31 | `sha256:ecb91e6679d5` | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.24-nonroot@sha256:ecb91e6679d5bfb463470cf0c0c4608ce596bba1ca4b27c7ccc6073e335167eb` |
+| 4 | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.24` | 24.24.0 | :24 | 0 | 23 | 42 | 159.0 MB | 2026-12-31 | `sha256:65f7dd6a56bf` | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.24@sha256:65f7dd6a56bfaaa52cb25ff935c10d454d58f53aeb675053c5e3476d6448159d` |
+| 5 | `mcr.microsoft.com/azurelinux/catalog/nodejs:24-azl4` | 24.24.0 | - | 0 | 23 | 42 | 182.0 MB | 2026-12-30 | `sha256:5e8d3420a433` | `mcr.microsoft.com/azurelinux/catalog/nodejs:24-azl4@sha256:5e8d3420a433e03b6a1a1042141e1cc4d86b1a55cf92bf983ef7abcb81b0af66` |
+| 6 | `mcr.microsoft.com/azurelinux/base/nodejs:24.23` | 24.23.0 | - | 0 | 28 | 103 | 200.0 MB | 2026-12-07 | `sha256:71e1e7195cc8` | `mcr.microsoft.com/azurelinux/base/nodejs:24.23@sha256:71e1e7195cc8811513b5a82f8baea5af24f29ca8bfe7af4b1b8e9e4b96930a93` |
+| 7 | `mcr.microsoft.com/azurelinux/base/nodejs:24.22` | 24.22.3 | - | 0 | 34 | 121 | 200.0 MB | 2026-12-01 | `sha256:2a3f16227988` | `mcr.microsoft.com/azurelinux/base/nodejs:24.22@sha256:2a3f16227988c4ac3900224e04189fde22abdd79acaa2ee7e1616775068dbba0` |
+| 8 | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.23-nonroot` | 24.23.0 | - | 0 | 44 | 123 | 159.0 MB | 2026-12-07 | `sha256:58c5e47c02d4` | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.23-nonroot@sha256:58c5e47c02d4a1280df86d5e9e04c29c29be4292e49d464969389d452fdb3e3f` |
+| 9 | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.23` | 24.23.0 | - | 0 | 44 | 123 | 159.0 MB | 2026-12-07 | `sha256:ba8d6f2b62e8` | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.23@sha256:ba8d6f2b62e8f3d44cef4ed1236fb1e1930589d6182efa896edab95684d1c3d5` |
+| 10 | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.22-nonroot` | 24.22.3 | - | 0 | 55 | 154 | 159.0 MB | 2026-12-01 | `sha256:98e7f032f4eb` | `mcr.microsoft.com/azurelinux/distroless/nodejs:24.22-nonroot@sha256:98e7f032f4eb6b2897f70d5caa41c3456840c002a072281f769fbd021c938f2c` |
 
 ## Python
 
 | Rank | Image | Version | Also Tagged As | Crit | High | Total | Size | Created | Digest | Pinned Reference |
 |------|-------|---------|----------------|------|------|-------|------|---------|--------|------------------|
-| 1 | `mcr.microsoft.com/azurelinux/catalog/python:3.14-azl4` | 3.14.11 | - | 0 | 0 | 0 | 88.9 MB | 2026-12-30 | `sha256:d2026765486d` | `mcr.microsoft.com/azurelinux/catalog/python:3.14-azl4@sha256:d2026765486d29c33a66a684ada6c959760825636519cb63cfdfa3eee598a7a9` |
-| 2 | `mcr.microsoft.com/azurelinux/distroless/python:3.12-nonroot` | 3.12.16 | :3-nonroot | 0 | 8 | 14 | 84.0 MB | 2026-12-07 | `sha256:7effeb4fce7c` | `mcr.microsoft.com/azurelinux/distroless/python:3.12-nonroot@sha256:7effeb4fce7c7d0073974f03b6e3262c1eca74998089c0eacd5f71a10efe6778` |
-| 3 | `mcr.microsoft.com/azurelinux/distroless/python:3.12` | 3.12.16 | :3 | 0 | 8 | 14 | 84.0 MB | 2026-12-07 | `sha256:013fde72e818` | `mcr.microsoft.com/azurelinux/distroless/python:3.12@sha256:013fde72e8189adae8ac62c70df9eda754ff4c6ee7923b98e5089f925760377e` |
-| 4 | `mcr.microsoft.com/azurelinux/base/python:3.12` | 3.12.16 | :3 | 0 | 13 | 28 | 140.0 MB | 2026-12-07 | `sha256:1c2474330800` | `mcr.microsoft.com/azurelinux/base/python:3.12@sha256:1c2474330800aa8e2d29a823d4efbf55100360284a5823dd5fd74a14c10d6c37` |
+| 1 | `mcr.microsoft.com/azurelinux/distroless/python:3.12-nonroot` | 3.12.16 | :3-nonroot | 0 | 0 | 0 | 84.0 MB | 2026-12-31 | `sha256:2008a605b373` | `mcr.microsoft.com/azurelinux/distroless/python:3.12-nonroot@sha256:2008a605b3734b375be1d0a01a4444416c124465fea8adf716c8f5e0bb70cde0` |
+| 2 | `mcr.microsoft.com/azurelinux/distroless/python:3.12` | 3.12.16 | :3 | 0 | 0 | 0 | 84.0 MB | 2026-12-31 | `sha256:907c0e3f06e5` | `mcr.microsoft.com/azurelinux/distroless/python:3.12@sha256:907c0e3f06e5d8111fc3fd482ff24d604f1bcc34ef6f86bfa268ca43dcce5ae7` |
+| 3 | `mcr.microsoft.com/azurelinux/catalog/python:3.14-azl4` | 3.14.11 | - | 0 | 0 | 0 | 88.9 MB | 2026-12-30 | `sha256:d2026765486d` | `mcr.microsoft.com/azurelinux/catalog/python:3.14-azl4@sha256:d2026765486d29c33a66a684ada6c959760825636519cb63cfdfa3eee598a7a9` |
+| 4 | `mcr.microsoft.com/azurelinux/base/python:3.12` | 3.12.16 | :3 | 0 | 0 | 0 | 140.0 MB | 2026-12-31 | `sha256:a0d4f9554a71` | `mcr.microsoft.com/azurelinux/base/python:3.12@sha256:a0d4f9554a7167f8690dfdb1da021eaa209b5a0c57b4600afec3dddead5b06b5` |
 
 ## Rust
 
 | Rank | Image | Version | Also Tagged As | Crit | High | Total | Size | Created | Digest | Pinned Reference |
 |------|-------|---------|----------------|------|------|-------|------|---------|--------|------------------|
-| 1 | `mcr.microsoft.com/azurelinux/base/rust:1` | 1.98.1 | - | 0 | 53 | 108 | 1.74 GB | 2026-12-18 | `sha256:1c3a270fa26f` | `mcr.microsoft.com/azurelinux/base/rust:1@sha256:1c3a270fa26f1edfc358a35fdb2bdb52a56ced497ac9355a77e57cb79f34d08b` |
+| 1 | `mcr.microsoft.com/azurelinux/base/rust:1` | 1.98.1 | - | 0 | 0 | 0 | 1.74 GB | 2026-12-31 | `sha256:5b67350dac12` | `mcr.microsoft.com/azurelinux/base/rust:1@sha256:5b67350dac12b9ebae05087ab5ae2135c1edee65fe2280b3eb6c35d0e7a387d4` |
 
 ## Base / No Runtime
 
@@ -216,13 +216,13 @@ This report includes analysis from **57 configured sources** across 12 groups (s
 | 1 | `mcr.microsoft.com/azurelinux/distroless/minimal:3.0` | 3.0 | - | 0 | 0 | 0 | 3.8 MB | 2026-12-07 | `sha256:05942a71b5c9` | `mcr.microsoft.com/azurelinux/distroless/minimal:3.0@sha256:05942a71b5c9164d6ef7d055e739732c0abec5009f2a022553eef87c90ed8363` |
 | 2 | `mcr.microsoft.com/azurelinux/catalog/busybox:1.37-azl4` | 4.0 | - | 0 | 0 | 0 | 4.0 MB | 2026-12-30 | `sha256:11a583e931c0` | `mcr.microsoft.com/azurelinux/catalog/busybox:1.37-azl4@sha256:11a583e931c0520c5af48964e3959d7148635be92cc9e665b270f3381b2b10c4` |
 | 3 | `mcr.microsoft.com/azurelinux/core:4-distroless-minimal` | 4.0 | - | 0 | 0 | 0 | 4.1 MB | 2026-12-30 | `sha256:03b997244d13` | `mcr.microsoft.com/azurelinux/core:4-distroless-minimal@sha256:03b997244d1346ba4825558784557f8cd5e1f4a6eddf11dd6cfed42899008e78` |
-| 4 | `mcr.microsoft.com/azurelinux/busybox:1.36` | 3.0 | - | 0 | 0 | 0 | 14.1 MB | 2026-12-07 | `sha256:ea12e467dac5` | `mcr.microsoft.com/azurelinux/busybox:1.36@sha256:ea12e467dac59a1876be921efe1e5474183be0f402a289aa3fb85b4345700217` |
+| 4 | `mcr.microsoft.com/azurelinux/busybox:1.36` | 3.0 | - | 0 | 0 | 0 | 14.1 MB | 2026-12-31 | `sha256:0916cc1d4743` | `mcr.microsoft.com/azurelinux/busybox:1.36@sha256:0916cc1d4743774db279846cf509c9f7ef96d6d531fd7371076a9bc5a213de5a` |
 | 5 | `mcr.microsoft.com/azurelinux/core:4-distroless` | 4.0 | - | 0 | 0 | 0 | 21.3 MB | 2026-12-30 | `sha256:b251307426fa` | `mcr.microsoft.com/azurelinux/core:4-distroless@sha256:b251307426fa648eb4ba7a25cdb9adb7ae376735529b54bb4148af87bde5c463` |
 | 6 | `mcr.microsoft.com/dotnet/runtime-deps:10.0-azurelinux3.0-distroless` | 3.0 | - | 0 | 0 | 0 | 29.7 MB | 2026-12-09 | `sha256:46f49d5776bc` | `mcr.microsoft.com/dotnet/runtime-deps:10.0-azurelinux3.0-distroless@sha256:46f49d5776bc9a20bb550331f299f7b525846d3e7b13fb4316a814382a62c1d0` |
-| 7 | `mcr.microsoft.com/azurelinux/distroless/base:3.0` | 3.0 | - | 0 | 0 | 0 | 34.3 MB | 2026-12-07 | `sha256:785a3d183fc5` | `mcr.microsoft.com/azurelinux/distroless/base:3.0@sha256:785a3d183fc52f45827cd2fcccdb629362a3df9126f45db637942e59130fef7b` |
+| 7 | `mcr.microsoft.com/azurelinux/distroless/base:3.0` | 3.0 | - | 0 | 0 | 0 | 34.3 MB | 2026-12-31 | `sha256:9b564c1d2409` | `mcr.microsoft.com/azurelinux/distroless/base:3.0@sha256:9b564c1d240969ed3a4ab7571a5af7d3cad05968de1bbc8042b24613eb0527ce` |
 | 8 | `mcr.microsoft.com/dotnet/runtime-deps:10.0-azurelinux4.0-distroless` | 4.0 | - | 0 | 0 | 0 | 36.7 MB | 2026-12-31 | `sha256:be4fd4b6de07` | `mcr.microsoft.com/dotnet/runtime-deps:10.0-azurelinux4.0-distroless@sha256:be4fd4b6de07bcc46bebab6e74ee64cacb9ff5d218ec4e37cbcf084d742a0793` |
 | 9 | `mcr.microsoft.com/azurelinux/core:4` | 4.0 | - | 0 | 0 | 0 | 74.2 MB | 2026-12-30 | `sha256:a30efbbaea04` | `mcr.microsoft.com/azurelinux/core:4@sha256:a30efbbaea046b2b6a717c8dc7862ae09feed2149b2b58104a1de5287dab9749` |
-| 10 | `mcr.microsoft.com/azurelinux/base/core:3.0` | 3.0 | - | 0 | 13 | 28 | 76.9 MB | 2026-12-07 | `sha256:3d80808f5246` | `mcr.microsoft.com/azurelinux/base/core:3.0@sha256:3d80808f5246bec33b0ba1c13c11ae5639fb322520b4781a8ca8e061e3817cf9` |
+| 10 | `mcr.microsoft.com/azurelinux/base/core:3.0` | 3.0 | - | 0 | 0 | 0 | 76.9 MB | 2026-12-31 | `sha256:5004ab67cc14` | `mcr.microsoft.com/azurelinux/base/core:3.0@sha256:5004ab67cc14ef99c4689e2e96022e79703b485ea1b331ce767b6d400cbd8250` |
 
 ### Ubuntu
 
